@@ -48,6 +48,7 @@ export type PatchContactRequestDto = {
   phoneNumbers?: Array<CreatePhoneNumber> | undefined;
   bankAccount?: BankAccount | undefined;
   projectId?: string | undefined;
+  vatId?: string | undefined;
 };
 
 /** @internal */
@@ -67,6 +68,7 @@ export type PatchContactRequestDto$Outbound = {
   phoneNumbers?: Array<CreatePhoneNumber$Outbound> | undefined;
   bankAccount?: BankAccount$Outbound | undefined;
   projectId?: string | undefined;
+  vatId?: string | undefined;
 };
 
 /** @internal */
@@ -83,6 +85,7 @@ export const PatchContactRequestDto$outboundSchema: z.ZodMiniType<
     phoneNumbers: z.optional(z.array(CreatePhoneNumber$outboundSchema)),
     bankAccount: z.optional(BankAccount$outboundSchema),
     projectId: z.optional(z.string()),
+    vatId: z.optional(z.string()),
   })
 );
 
