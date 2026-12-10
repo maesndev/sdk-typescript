@@ -1,19 +1,19 @@
 lockVersion: 2.0.0
 id: b4a29653-32d8-43f6-ba1e-9aa569fce206
 management:
-  docChecksum: cf17a2b1b43a0dde73c3d88f0d52685a
+  docChecksum: dbc1bc65257082552d4ce068c7fbf64a
   docVersion: "1.0"
-  speakeasyVersion: 1.812.1
-  generationVersion: 2.968.17
-  releaseVersion: 0.8.32
-  configChecksum: 068b4ad58e25a94aafc65c0ddb8e8086
+  speakeasyVersion: 1.814.2
+  generationVersion: 2.970.2
+  releaseVersion: 0.8.33
+  configChecksum: f7e99beec475d6aada240f9d2f9843e0
   repoURL: https://github.com/maesndev/sdk-typescript.git
   installationURL: https://github.com/maesndev/sdk-typescript
   published: true
 persistentEdits:
-  generation_id: 8f201420-b60f-44f6-a422-331b77c5122b
-  pristine_commit_hash: cddb231e97589a1b66109796e8bbb95c582c49ca
-  pristine_tree_hash: 45d66c6d30801e4d00ebd3d2b9ea7e69b41fc2d6
+  generation_id: 0b9a42dd-f00f-4678-94f4-31a37c46298d
+  pristine_commit_hash: a0604618f74174ccc1ebbcb6ade325313e47b811
+  pristine_tree_hash: d96831345f7265ac561019af8a0292c23f18418b
 features:
   typescript:
     additionalDependencies: 0.1.0
@@ -6196,8 +6196,8 @@ trackedFiles:
     pristine_git_object: 50d32ecf4b3fca4525305fb4830855202c1f000f
   docs/models/patch-contact-request-dto.md:
     id: 3453061c6a9e
-    last_write_checksum: sha1:7f56d3e10d180693a21c816b4ab38254ced57047
-    pristine_git_object: 7a103a9e9e8d9747f8ecccbee94fdcc08c11928d
+    last_write_checksum: sha1:d03dde3b55a985649ab3aa54995e825350fa0fa8
+    pristine_git_object: 1030a0b35c8ea71469d8c7712f75b0c809f35fb7
   docs/models/patch-invoice-request-dto-invoice-type.md:
     id: a8840ba8a825
     last_write_checksum: sha1:410f2142aff89667a0c1cc771625a9de5108f6cb
@@ -6520,12 +6520,12 @@ trackedFiles:
     pristine_git_object: 620f120672c2be3445356aaae6d877d4d89c43d5
   jsr.json:
     id: 7f6ab7767282
-    last_write_checksum: sha1:02bdd17e4b40ca03bee31cc6e0788b74c7064f39
-    pristine_git_object: 8ee2aaf5b21aba2b8e15b8653b1df29eae7bbb61
+    last_write_checksum: sha1:bce262132cb993b21bd66f93ca44a5a2ae829263
+    pristine_git_object: 3b7689f4da299073659b2527a548118554d73645
   package.json:
     id: 7030d0b2f71b
-    last_write_checksum: sha1:7faf3d72c50b5d7af89dea22ffa5b609db60ca93
-    pristine_git_object: 91dcabfbc2343d27679b8102fb28f4a288f540b7
+    last_write_checksum: sha1:436352dd27ec7297123019ec324d208266f3a386
+    pristine_git_object: ec5a237c0a03fb66098a98bc71b892f634123052
   src/core.ts:
     id: f431fdbcd144
     last_write_checksum: sha1:2eff2a6c77b0c787da6418de861acc36733c433a
@@ -7272,8 +7272,8 @@ trackedFiles:
     pristine_git_object: 44be0eae8246521b230e8e711a88eff738fc015d
   src/lib/config.ts:
     id: 320761608fb3
-    last_write_checksum: sha1:ffde2e6b2f80939a91beba387b3cdf8f2ae38278
-    pristine_git_object: 14430dabbcff33d5f0b3f9d6aadd8b4174ccd0bb
+    last_write_checksum: sha1:f9ac35e06b4e98955918a2a346fd661eb681b918
+    pristine_git_object: ef8ee59cf0fc8f57ee877de160bd7efa83e06443
   src/lib/encodings.ts:
     id: 3bd8ead98afd
     last_write_checksum: sha1:d49408b88c0328b6ff59dc02466fc956dfd3c706
@@ -8576,8 +8576,8 @@ trackedFiles:
     pristine_git_object: b05b66f0063c097f7ff75094dd94da7547c1877b
   src/models/patch-contact-request-dto.ts:
     id: c05914a36b5b
-    last_write_checksum: sha1:1d1afccf0c20790f0751549d1462ae49947a4182
-    pristine_git_object: dfbbad6a27cbab5aba243a2c89092cf042abf3cb
+    last_write_checksum: sha1:d3f6d57928e86b3d3d0cf4a702a6213f45170a0b
+    pristine_git_object: f120422d396f8fcef90f7b49712317c3353e8b0b
   src/models/patch-invoice-request-dto.ts:
     id: c468b8547041
     last_write_checksum: sha1:cdbf55a652a27b92f7e1d89312bd0fc1ae40abea
@@ -10340,6 +10340,4 @@ examples:
         "200":
           application/json: {"data": {"isDocumentStorageEnabled": true}, "errors": {}, "rawData": {}}
 examplesVersion: 1.0.2
-releaseNotes: |
-  ## Typescript SDK Changes:
-  * `maesn.accounting.getDocumentPermissions()`: **Added**
+releaseNotes: "## Typescript SDK Changes:\n* `maesn.accounting.patchCustomers()`: \n  *  `request.body.vatId` **Added**\n* `maesn.accounting.patchSupplier()`: \n  *  `request.body.vatId` **Added**\n"

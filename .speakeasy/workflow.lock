@@ -1,9 +1,9 @@
-speakeasyVersion: 1.812.1
+speakeasyVersion: 1.814.2
 sources:
     Maesn unified API:
         sourceNamespace: maesn-unified-api
-        sourceRevisionDigest: sha256:ac3832a2179a3be952415b1f502beec136556a4ba505c970526ff0599cc31938
-        sourceBlobDigest: sha256:ab0cfcdb8b6e3eca6b5b84aa7c2462bc7e217494815edd1ea8dae99e77c6c6e3
+        sourceRevisionDigest: sha256:c72c5112474bdbaa0721b5236119fc6098481c926faee284f6bc6383adfab59b
+        sourceBlobDigest: sha256:a82e72b0d67ecdd5d7384bc2683b5a64db27553a77cd79c682b1b9876cf55d4f
         tags:
             - latest
             - "1.0"
@@ -11,10 +11,10 @@ targets:
     maesn:
         source: Maesn unified API
         sourceNamespace: maesn-unified-api
-        sourceRevisionDigest: sha256:ac3832a2179a3be952415b1f502beec136556a4ba505c970526ff0599cc31938
-        sourceBlobDigest: sha256:ab0cfcdb8b6e3eca6b5b84aa7c2462bc7e217494815edd1ea8dae99e77c6c6e3
+        sourceRevisionDigest: sha256:c72c5112474bdbaa0721b5236119fc6098481c926faee284f6bc6383adfab59b
+        sourceBlobDigest: sha256:a82e72b0d67ecdd5d7384bc2683b5a64db27553a77cd79c682b1b9876cf55d4f
         codeSamplesNamespace: maesn-unified-api-typescript-code-samples
-        codeSamplesRevisionDigest: sha256:5cb75d8244feae4ae691b4ac5fd5de729f2996b9fb72a009e3a31b93001289ee
+        codeSamplesRevisionDigest: sha256:eb5a91f7820416a55f7bb3829b9d236583b8f47fcc19419752831df00620c0c1
 workflow:
     workflowVersion: 1.0.0
     speakeasyVersion: latest

@@ -9944,9 +9944,8 @@ paths:
       tags:
         - auth
       parameters:
-        - name: accountKey
-          in: query
-          description: End user account key (X-ACCOUNT-KEY) identifying the end user whose selections are being saved
+        - name: x-account-key
+          in: header
           required: true
           schema:
             type: string
@@ -21681,6 +21680,8 @@ components:
         bankAccount:
           $ref: '#/components/schemas/bankAccount'
         projectId:
+          type: string
+        vatId:
           type: string
     CreateContactAddressV2:
       type: object
