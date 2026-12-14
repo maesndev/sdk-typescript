@@ -278,6 +278,7 @@ run();
 * [createBookingProposalAsync](docs/sdks/accounting/README.md#createbookingproposalasync)
 * [getCurrencies](docs/sdks/accounting/README.md#getcurrencies)
 * [getReasonCodes](docs/sdks/accounting/README.md#getreasoncodes)
+* [getPaymentMethods](docs/sdks/accounting/README.md#getpaymentmethods)
 * [getToleranceLimits](docs/sdks/accounting/README.md#gettolerancelimits)
 
 ### [AccountingV2](docs/sdks/accountingv2/README.md)
@@ -451,6 +452,7 @@ To read more about standalone functions, check [FUNCTIONS.md](./FUNCTIONS.md).
 - [`accountingGetOpenItems`](docs/sdks/accounting/README.md#getopenitems)
 - [`accountingGetOpenItemsAsync`](docs/sdks/accounting/README.md#getopenitemsasync)
 - [`accountingGetPayment`](docs/sdks/accounting/README.md#getpayment)
+- [`accountingGetPaymentMethods`](docs/sdks/accounting/README.md#getpaymentmethods)
 - [`accountingGetPayments`](docs/sdks/accounting/README.md#getpayments)
 - [`accountingGetPaymentTerm`](docs/sdks/accounting/README.md#getpaymentterm)
 - [`accountingGetPaymentTerms`](docs/sdks/accounting/README.md#getpaymentterms)

@@ -133,6 +133,7 @@ export * from "./patch-item-request-dto.js";
 export * from "./patch-line-item-request-dto.js";
 export * from "./patch-line-item-request.js";
 export * from "./payment-line.js";
+export * from "./payment-method-response-dto.js";
 export * from "./payment-response-dto.js";
 export * from "./payment-term-response-dto.js";
 export * from "./phone-number-v2.js";

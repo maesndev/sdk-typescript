@@ -3227,6 +3227,16 @@ paths:
           description: When true, returns the unprocessed response from the upstream target system
           schema:
             type: boolean
+        - name: type
+          required: false
+          in: query
+          description: Type of journals to return (Business Central only). Without it, all types are returned
+          schema:
+            enum:
+              - GENERAL
+              - CUSTOMER_PAYMENT
+              - VENDOR_PAYMENT
+            type: string
         - name: X-API-KEY
           description: API key
           in: header
@@ -8880,6 +8890,87 @@ paths:
         statusCodes:
           - 5XX
         retryConnectionErrors: true
+  /accounting/paymentMethods:
+    get:
+      operationId: getPaymentMethods
+      parameters:
+        - name: page
+          required: false
+          in: query
+          schema:
+            type: number
+        - name: limit
+          required: false
+          in: query
+          schema:
+            enum:
+              - 5
+              - 10
+              - 20
+              - 50
+              - 100
+            type: integer
+        - name: lastModifiedAt
+          required: false
+          in: query
+          description: ISO 8601 timestamp; only records modified after this date are returned
+          schema:
+            type: string
+        - name: environmentName
+          required: false
+          in: query
+          description: Environment name (required for multi-environment systems such as Business Central)
+          schema:
+            type: string
+        - name: companyId
+          required: false
+          in: query
+          description: ID of the company (required for multi-company target systems)
+          schema:
+            type: string
+        - name: rawData
+          required: false
+          in: query
+          description: When true, returns the unprocessed response from the upstream target system
+          schema:
+            type: boolean
+        - name: X-API-KEY
+          description: API key
+          in: header
+          schema:
+            type: string
+          x-speakeasy-name-override: apiKey
+        - name: X-ACCOUNT-KEY
+          description: Account key
+          in: header
+          schema:
+            type: string
+          x-speakeasy-name-override: accountKey
+      responses:
+        "200":
+          description: List of payment methods for the authenticated end user's connected target system
+          content:
+            application/json:
+              schema:
+                allOf:
+                  - $ref: '#/components/schemas/BaseResponseDto'
+                  - properties:
+                      data:
+                        type: array
+                        items:
+                          $ref: '#/components/schemas/PaymentMethodResponseDto'
+      tags:
+        - accounting
+      x-speakeasy-retries:
+        strategy: backoff
+        backoff:
+          initialInterval: 500
+          maxInterval: 60000
+          maxElapsedTime: 3600000
+          exponent: 1.5
+        statusCodes:
+          - 5XX
+        retryConnectionErrors: true
   /accounting/toleranceLimits:
     get:
       operationId: getToleranceLimits
@@ -9944,9 +10035,8 @@ paths:
       tags:
         - auth
       parameters:
-        - name: accountKey
-          in: query
-          description: End user account key (X-ACCOUNT-KEY) identifying the end user whose selections are being saved
+        - name: x-account-key
+          in: header
           required: true
           schema:
             type: string
@@ -20913,6 +21003,26 @@ components:
         - id
         - code
         - description
+    PaymentMethodResponseDto:
+      type: object
+      properties:
+        id:
+          type: string
+          nullable: true
+        code:
+          type: string
+          nullable: true
+        description:
+          type: string
+          nullable: true
+        updatedDate:
+          type: string
+          nullable: true
+      required:
+        - id
+        - code
+        - description
+        - updatedDate
     CurrencyResponseDto:
       type: object
       properties:
@@ -21681,6 +21791,8 @@ components:
         bankAccount:
           $ref: '#/components/schemas/bankAccount'
         projectId:
+          type: string
+        vatId:
           type: string
     CreateContactAddressV2:
       type: object

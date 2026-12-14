@@ -2731,6 +2731,26 @@ const accountingGetReasonCodes =
       })).then((module) => module.accountingGetReasonCodes(...args).$inspect()),
     )) as typeof import("../funcs/accounting-get-reason-codes.js").accountingGetReasonCodes;
 
+let accountingGetPaymentMethods$module:
+  | Promise<typeof import("../funcs/accounting-get-payment-methods.js")>
+  | undefined;
+const accountingGetPaymentMethods =
+  ((
+    ...args: Parameters<
+      typeof import("../funcs/accounting-get-payment-methods.js").accountingGetPaymentMethods
+    >
+  ) =>
+    new APIPromise(
+      (accountingGetPaymentMethods$module ??= import(
+        "../funcs/accounting-get-payment-methods.js"
+      ).catch((error: unknown) => {
+        accountingGetPaymentMethods$module = undefined;
+        throw error;
+      })).then((module) =>
+        module.accountingGetPaymentMethods(...args).$inspect()
+      ),
+    )) as typeof import("../funcs/accounting-get-payment-methods.js").accountingGetPaymentMethods;
+
 let accountingGetToleranceLimits$module:
   | Promise<typeof import("../funcs/accounting-get-tolerance-limits.js")>
   | undefined;
@@ -4319,6 +4339,17 @@ export class Accounting extends ClientSDK {
     options?: RequestOptions,
   ): Promise<operations.GetReasonCodesResponse> {
     return unwrapAsync(accountingGetReasonCodes(
+      this,
+      request,
+      options,
+    ));
+  }
+
+  async getPaymentMethods(
+    request?: operations.GetPaymentMethodsRequest | undefined,
+    options?: RequestOptions,
+  ): Promise<operations.GetPaymentMethodsResponse> {
+    return unwrapAsync(accountingGetPaymentMethods(
       this,
       request,
       options,

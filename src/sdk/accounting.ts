@@ -100,6 +100,7 @@ import { accountingGetOffer } from "../funcs/accounting-get-offer.js";
 import { accountingGetOffers } from "../funcs/accounting-get-offers.js";
 import { accountingGetOpenItemsAsync } from "../funcs/accounting-get-open-items-async.js";
 import { accountingGetOpenItems } from "../funcs/accounting-get-open-items.js";
+import { accountingGetPaymentMethods } from "../funcs/accounting-get-payment-methods.js";
 import { accountingGetPaymentTerm } from "../funcs/accounting-get-payment-term.js";
 import { accountingGetPaymentTerms } from "../funcs/accounting-get-payment-terms.js";
 import { accountingGetPayment } from "../funcs/accounting-get-payment.js";
@@ -1719,6 +1720,17 @@ export class Accounting extends ClientSDK {
     options?: RequestOptions,
   ): Promise<operations.GetReasonCodesResponse> {
     return unwrapAsync(accountingGetReasonCodes(
+      this,
+      request,
+      options,
+    ));
+  }
+
+  async getPaymentMethods(
+    request?: operations.GetPaymentMethodsRequest | undefined,
+    options?: RequestOptions,
+  ): Promise<operations.GetPaymentMethodsResponse> {
+    return unwrapAsync(accountingGetPaymentMethods(
       this,
       request,
       options,

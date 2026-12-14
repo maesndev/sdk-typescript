@@ -24,6 +24,19 @@ export const GetJournalsLimit = {
 } as const;
 export type GetJournalsLimit = ClosedEnum<typeof GetJournalsLimit>;
 
+/**
+ * Type of journals to return (Business Central only). Without it, all types are returned
+ */
+export const Type = {
+  General: "GENERAL",
+  CustomerPayment: "CUSTOMER_PAYMENT",
+  VendorPayment: "VENDOR_PAYMENT",
+} as const;
+/**
+ * Type of journals to return (Business Central only). Without it, all types are returned
+ */
+export type Type = ClosedEnum<typeof Type>;
+
 export type GetJournalsRequest = {
   page?: number | undefined;
   limit?: GetJournalsLimit | undefined;
@@ -43,6 +56,10 @@ export type GetJournalsRequest = {
    * When true, returns the unprocessed response from the upstream target system
    */
   rawData?: boolean | undefined;
+  /**
+   * Type of journals to return (Business Central only). Without it, all types are returned
+   */
+  type?: Type | undefined;
   /**
    * API key
    */
@@ -86,6 +103,10 @@ export const GetJournalsLimit$outboundSchema: z.ZodMiniEnum<
 > = /* @__PURE__ */ lazySchema$(() => z.enum(GetJournalsLimit));
 
 /** @internal */
+export const Type$outboundSchema: z.ZodMiniEnum<typeof Type> =
+  /* @__PURE__ */ lazySchema$(() => z.enum(Type));
+
+/** @internal */
 export type GetJournalsRequest$Outbound = {
   page?: number | undefined;
   limit?: number | undefined;
@@ -93,6 +114,7 @@ export type GetJournalsRequest$Outbound = {
   environmentName?: string | undefined;
   companyId?: string | undefined;
   rawData?: boolean | undefined;
+  type?: string | undefined;
   apiKey?: string | undefined;
   accountKey?: string | undefined;
 };
@@ -109,6 +131,7 @@ export const GetJournalsRequest$outboundSchema: z.ZodMiniType<
     environmentName: z.optional(z.string()),
     companyId: z.optional(z.string()),
     rawData: z.optional(z.boolean()),
+    type: z.optional(Type$outboundSchema),
     apiKey: z.optional(z.string()),
     accountKey: z.optional(z.string()),
   })
