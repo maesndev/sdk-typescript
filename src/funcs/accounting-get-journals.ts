@@ -90,6 +90,7 @@ async function $do(
     "limit": payload?.limit,
     "page": payload?.page,
     "rawData": payload?.rawData,
+    "type": payload?.type,
   });
 
   const headers = new Headers(compactMap({
