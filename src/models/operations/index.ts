@@ -3,6 +3,7 @@
  */
 
 export * from "./add-callback-url.js";
+export * from "./book-journal-entry.js";
 export * from "./book-payment.js";
 export * from "./check.js";
 export * from "./count-end-users-by-system.js";

@@ -200,6 +200,7 @@ run();
 * [getJournalEntryAttachments](docs/sdks/accounting/README.md#getjournalentryattachments)
 * [createJournalEntryAttachments](docs/sdks/accounting/README.md#createjournalentryattachments)
 * [getJournalEntryAttachmentById](docs/sdks/accounting/README.md#getjournalentryattachmentbyid)
+* [bookJournalEntry](docs/sdks/accounting/README.md#bookjournalentry)
 * [getOffers](docs/sdks/accounting/README.md#getoffers)
 * [createOffer](docs/sdks/accounting/README.md#createoffer)
 * [getOffer](docs/sdks/accounting/README.md#getoffer)
@@ -353,6 +354,7 @@ To read more about standalone functions, check [FUNCTIONS.md](./FUNCTIONS.md).
 
 <summary>Available standalone functions</summary>
 
+- [`accountingBookJournalEntry`](docs/sdks/accounting/README.md#bookjournalentry)
 - [`accountingBookPayment`](docs/sdks/accounting/README.md#bookpayment)
 - [`accountingCreateAccount`](docs/sdks/accounting/README.md#createaccount)
 - [`accountingCreateBankAccount`](docs/sdks/accounting/README.md#createbankaccount)

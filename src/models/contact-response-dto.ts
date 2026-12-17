@@ -47,9 +47,12 @@ export type ContactResponseDto = {
   companyName: string | null;
   contactPersons: Array<ContactPerson> | null;
   contactType: ContactResponseDtoContactType | null;
+  currency?: string | null | undefined;
   documentId: string | null;
   emailAddresses: Array<EmailAddress> | null;
   number: string | null;
+  paymentMethodId?: string | null | undefined;
+  paymentTermId?: string | null | undefined;
   phoneNumbers: Array<PhoneNumber> | null;
   projectId: string | null;
   role: ContactResponseDtoRole | null;
@@ -82,9 +85,12 @@ export const ContactResponseDto$inboundSchema: z.ZodMiniType<
     companyName: types.nullable(types.string()),
     contactPersons: types.nullable(z.array(ContactPerson$inboundSchema)),
     contactType: types.nullable(ContactResponseDtoContactType$inboundSchema),
+    currency: z.optional(z.nullable(types.string())),
     documentId: types.nullable(types.string()),
     emailAddresses: types.nullable(z.array(EmailAddress$inboundSchema)),
     number: types.nullable(types.string()),
+    paymentMethodId: z.optional(z.nullable(types.string())),
+    paymentTermId: z.optional(z.nullable(types.string())),
     phoneNumbers: types.nullable(z.array(PhoneNumber$inboundSchema)),
     projectId: types.nullable(types.string()),
     role: types.nullable(ContactResponseDtoRole$inboundSchema),

@@ -142,6 +142,7 @@ async function $do(
 
   const query = encodeFormQuery({
     "companyId": payload.companyId,
+    "journalCode": payload.journalCode,
   });
 
   const headers = new Headers(compactMap({

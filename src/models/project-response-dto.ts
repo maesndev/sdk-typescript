@@ -8,6 +8,10 @@ import { ClosedEnum } from "../types/enums.js";
 import { Result as SafeParseResult } from "../types/fp.js";
 import * as types from "../types/primitives.js";
 import { SDKValidationError } from "./errors/sdk-validation-error.js";
+import {
+  ProjectTaskResponse,
+  ProjectTaskResponse$inboundSchema,
+} from "./project-task-response.js";
 
 export const ProjectResponseDtoCurrency = {
   Aed: "AED",
@@ -190,6 +194,7 @@ export type ProjectResponseDto = {
   name: string | null;
   number: string | null;
   parentProjectId: string | null;
+  projectTasks: Array<ProjectTaskResponse>;
   status: ProjectResponseDtoStatus | null;
   startDate: string | null;
   updatedDate: string | null;
@@ -221,6 +226,7 @@ export const ProjectResponseDto$inboundSchema: z.ZodMiniType<
     name: types.nullable(types.string()),
     number: types.nullable(types.string()),
     parentProjectId: types.nullable(types.string()),
+    projectTasks: z.array(ProjectTaskResponse$inboundSchema),
     status: types.nullable(ProjectResponseDtoStatus$inboundSchema),
     startDate: types.nullable(types.string()),
     updatedDate: types.nullable(types.string()),

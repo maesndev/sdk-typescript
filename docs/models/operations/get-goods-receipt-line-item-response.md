@@ -14,14 +14,15 @@ let value: GetGoodsReceiptLineItemResponse = {
     description: "skateboard airport since bravely aboard",
     itemId: "<id>",
     itemName: "<value>",
-    projectId: null,
-    purchaseOrderId: "<id>",
-    quantityOrdered: null,
-    quantityReceived: 1638.32,
+    itemNumber: null,
+    projectId: "<id>",
+    purchaseOrderId: null,
+    quantityOrdered: 1638.32,
+    quantityReceived: 3976.35,
     updatedDate: "<value>",
   },
   errors: {},
-  rawData: {},
+  rawData: null,
 };
 ```
 
