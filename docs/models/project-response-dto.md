@@ -16,7 +16,8 @@ let value: ProjectResponseDto = {
   name: "<value>",
   number: "<value>",
   parentProjectId: "<id>",
-  status: "CLOSED",
+  projectTasks: [],
+  status: "ACTIVE",
   startDate: "<value>",
   updatedDate: "<value>",
 };
@@ -36,6 +37,7 @@ let value: ProjectResponseDto = {
 | `name`                                                                          | *string*                                                                        | :heavy_check_mark:                                                              | N/A                                                                             |
 | `number`                                                                        | *string*                                                                        | :heavy_check_mark:                                                              | N/A                                                                             |
 | `parentProjectId`                                                               | *string*                                                                        | :heavy_check_mark:                                                              | N/A                                                                             |
+| `projectTasks`                                                                  | [models.ProjectTaskResponse](../models/project-task-response.md)[]              | :heavy_check_mark:                                                              | N/A                                                                             |
 | `status`                                                                        | [models.ProjectResponseDtoStatus](../models/project-response-dto-status.md)     | :heavy_check_mark:                                                              | N/A                                                                             |
 | `startDate`                                                                     | *string*                                                                        | :heavy_check_mark:                                                              | N/A                                                                             |
 | `updatedDate`                                                                   | *string*                                                                        | :heavy_check_mark:                                                              | N/A                                                                             |

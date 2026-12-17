@@ -1231,6 +1231,26 @@ const accountingGetJournalEntryAttachmentById =
       ),
     )) as typeof import("../funcs/accounting-get-journal-entry-attachment-by-id.js").accountingGetJournalEntryAttachmentById;
 
+let accountingBookJournalEntry$module:
+  | Promise<typeof import("../funcs/accounting-book-journal-entry.js")>
+  | undefined;
+const accountingBookJournalEntry =
+  ((
+    ...args: Parameters<
+      typeof import("../funcs/accounting-book-journal-entry.js").accountingBookJournalEntry
+    >
+  ) =>
+    new APIPromise(
+      (accountingBookJournalEntry$module ??= import(
+        "../funcs/accounting-book-journal-entry.js"
+      ).catch((error: unknown) => {
+        accountingBookJournalEntry$module = undefined;
+        throw error;
+      })).then((module) =>
+        module.accountingBookJournalEntry(...args).$inspect()
+      ),
+    )) as typeof import("../funcs/accounting-book-journal-entry.js").accountingBookJournalEntry;
+
 let accountingGetOffers$module:
   | Promise<typeof import("../funcs/accounting-get-offers.js")>
   | undefined;
@@ -3481,6 +3501,17 @@ export class Accounting extends ClientSDK {
     options?: RequestOptions,
   ): Promise<operations.GetJournalEntryAttachmentByIdResponse> {
     return unwrapAsync(accountingGetJournalEntryAttachmentById(
+      this,
+      request,
+      options,
+    ));
+  }
+
+  async bookJournalEntry(
+    request: operations.BookJournalEntryRequest,
+    options?: RequestOptions,
+  ): Promise<models.BaseResponseDto> {
+    return unwrapAsync(accountingBookJournalEntry(
       this,
       request,
       options,

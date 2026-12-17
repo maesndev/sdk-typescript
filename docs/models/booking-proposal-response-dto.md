@@ -68,10 +68,11 @@ let value: BookingProposalResponseDto = {
   number: "<value>",
   orderId: "<id>",
   paidDate: "<value>",
+  paymentReference: "<value>",
   paymentTermsId: "<id>",
   status: "DISPUTED",
   taskId: "<id>",
-  totalGrossAmount: 4868.44,
+  totalGrossAmount: 1279.61,
   updatedDate: "<value>",
   vatId: "<id>",
 };
@@ -109,6 +110,7 @@ let value: BookingProposalResponseDto = {
 | `number`                                                                                                | *string*                                                                                                | :heavy_check_mark:                                                                                      | N/A                                                                                                     |
 | `orderId`                                                                                               | *string*                                                                                                | :heavy_check_mark:                                                                                      | N/A                                                                                                     |
 | `paidDate`                                                                                              | *string*                                                                                                | :heavy_check_mark:                                                                                      | N/A                                                                                                     |
+| `paymentReference`                                                                                      | *string*                                                                                                | :heavy_check_mark:                                                                                      | N/A                                                                                                     |
 | `paymentTermsId`                                                                                        | *string*                                                                                                | :heavy_check_mark:                                                                                      | N/A                                                                                                     |
 | `status`                                                                                                | [models.BookingProposalResponseDtoStatus](../models/booking-proposal-response-dto-status.md)            | :heavy_check_mark:                                                                                      | N/A                                                                                                     |
 | `taskId`                                                                                                | *string*                                                                                                | :heavy_check_mark:                                                                                      | N/A                                                                                                     |
