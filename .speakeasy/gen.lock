@@ -3,17 +3,17 @@ id: b4a29653-32d8-43f6-ba1e-9aa569fce206
 management:
   docChecksum: 6a1a9a215b679aafa297f0d5bac4c71d
   docVersion: "1.0"
-  speakeasyVersion: 1.814.6
-  generationVersion: 2.973.6
-  releaseVersion: 0.8.34
-  configChecksum: 4cc0d493d54d581e8e1f600e0ce62209
+  speakeasyVersion: 1.814.7
+  generationVersion: 2.973.8
+  releaseVersion: 0.8.35
+  configChecksum: e11cfaba1fec847d3535e25a6b6f7e2c
   repoURL: https://github.com/maesndev/sdk-typescript.git
   installationURL: https://github.com/maesndev/sdk-typescript
   published: true
 persistentEdits:
-  generation_id: 282ce824-995e-43ad-bf6e-e05fa2c61726
-  pristine_commit_hash: 7f90b66d0bf07ac82c591bc82e95d2130c0841b6
-  pristine_tree_hash: 2962a60b645914ed7bfa9be131df772853096183
+  generation_id: 20237913-2e39-4f13-9986-7ae03a2f8eda
+  pristine_commit_hash: 9af9a2ee7a2c3663bdb7ca163da9cd42ccd31fb1
+  pristine_tree_hash: e97a887b79e3aee05c7ae21b372c29d6934dd3b0
 features:
   typescript:
     additionalDependencies: 0.1.0
@@ -6576,12 +6576,12 @@ trackedFiles:
     pristine_git_object: 620f120672c2be3445356aaae6d877d4d89c43d5
   jsr.json:
     id: 7f6ab7767282
-    last_write_checksum: sha1:de57142881973b86e996afea51ec17fe9e90412a
-    pristine_git_object: da43e30ff3b1060a0bf8ad204d411756ffc65fbc
+    last_write_checksum: sha1:3c0a441cc6b0ba6548d61ce98f161169a1c5c178
+    pristine_git_object: b64c5e694db5dce9fc65d9e9d390c36df5c51119
   package.json:
     id: 7030d0b2f71b
-    last_write_checksum: sha1:9f71436c3feb48b8bb6c028a66b40240470e2532
-    pristine_git_object: d3707f4b61a060203ea6812967d352ef83cf4beb
+    last_write_checksum: sha1:75372fd5c9101c8ab4954d967a9c1557628d5206
+    pristine_git_object: 2033f7fe58f3def8e73f430a1760c64eaa394247
   src/core.ts:
     id: f431fdbcd144
     last_write_checksum: sha1:2eff2a6c77b0c787da6418de861acc36733c433a
@@ -7336,8 +7336,8 @@ trackedFiles:
     pristine_git_object: 44be0eae8246521b230e8e711a88eff738fc015d
   src/lib/config.ts:
     id: 320761608fb3
-    last_write_checksum: sha1:5b71f3d915221b525ac94867fd9731120dd8dc88
-    pristine_git_object: 0a84e3fbb9665ac92a5b08c2343f37f1592ac999
+    last_write_checksum: sha1:f1e31420416abf2544837c5440b9c1eb91e27aa6
+    pristine_git_object: 2a1b93318447f72f04f9ea10148ee7d705bad658
   src/lib/encodings.ts:
     id: 3bd8ead98afd
     last_write_checksum: sha1:d49408b88c0328b6ff59dc02466fc956dfd3c706
@@ -10439,4 +10439,3 @@ examples:
         "201":
           application/json: {"data": {}, "errors": {}, "rawData": {}}
 examplesVersion: 1.0.2
-releaseNotes: "## Typescript SDK Changes:\n* `maesn.accounting.bookJournalEntry()`: **Added**\n* `maesn.accounting.getCustomers()`:  `response.data[]` **Changed**\n* `maesn.accounting.createCustomer()`: \n  *  `request.body` **Changed**\n  *  `response.data` **Changed**\n* `maesn.accounting.getCustomer()`:  `response.data` **Changed**\n* `maesn.accounting.updateCustomer()`: \n  *  `request.body` **Changed**\n  *  `response.data` **Changed**\n* `maesn.accounting.patchCustomers()`:  `response.data` **Changed**\n* `maesn.accounting.getSuppliers()`:  `response.data[]` **Changed**\n* `maesn.accounting.createSupplier()`: \n  *  `request.body` **Changed**\n  *  `response.data` **Changed**\n* `maesn.accounting.getSupplier()`:  `response.data` **Changed**\n* `maesn.accounting.updateSupplier()`: \n  *  `request.body` **Changed**\n  *  `response.data` **Changed**\n* `maesn.accounting.patchSupplier()`:  `response.data` **Changed**\n* `maesn.accounting.createContacts()`:  `response.data.entries[]` **Changed**\n* `maesn.accounting.createContactsV1()`:  `response.data.entries[]` **Changed**\n* `maesn.accounting.createJournalEntryAttachments()`: \n  *  `request.journalCode` **Added**\n* `maesn.accounting.getProjects()`:  `response.data[].projectTasks` **Added**\n* `maesn.accounting.createProject()`:  `response.data.projectTasks` **Added**\n* `maesn.accounting.getProject()`:  `response.data.projectTasks` **Added**\n* `maesn.accounting.createBookingProposal()`: \n  *  `request.body.bookingProposal` **Changed**\n  *  `response.data.paymentReference` **Added**\n* `maesn.accounting.getBookingProposals()`:  `response.data[].paymentReference` **Added**\n* `maesn.accounting.updateBookingProposal()`: \n  *  `request.body.bookingProposal` **Changed**\n  *  `response.data.paymentReference` **Added**\n* `maesn.accounting.getBookingProposal()`:  `response.data.paymentReference` **Added**\n* `maesn.accounting.getGoodsReceipts()`:  `response.data[].lineItems[].itemNumber` **Added**\n* `maesn.accounting.getGoodsReceipt()`:  `response.data.lineItems[].itemNumber` **Added**\n* `maesn.accounting.getGoodsReceiptLineItems()`:  `response.data[].itemNumber` **Added**\n* `maesn.accounting.getGoodsReceiptLineItem()`:  `response.data.itemNumber` **Added**\n"

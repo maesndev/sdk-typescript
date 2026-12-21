@@ -1,4 +1,4 @@
-speakeasyVersion: 1.814.6
+speakeasyVersion: 1.814.7
 sources:
     Maesn unified API:
         sourceNamespace: maesn-unified-api
@@ -14,7 +14,7 @@ targets:
         sourceRevisionDigest: sha256:d997990bf435233c910c59cbb4ae14611f6bf6942cf3383d76a5fa1ff377eb48
         sourceBlobDigest: sha256:1967012cbc3c1a2fe055eb2710812dde78e5899313362b7cc4447b0c306f6817
         codeSamplesNamespace: maesn-unified-api-typescript-code-samples
-        codeSamplesRevisionDigest: sha256:dc693667ed6344586132e94ba2f7bf3ccb6f506969a819c743edb9a9f99bddf3
+        codeSamplesRevisionDigest: sha256:a1fdbc807e372a4d3fd125d757ff9c14064851eca38a929b3489b033183b4e7a
 workflow:
     workflowVersion: 1.0.0
     speakeasyVersion: latest
