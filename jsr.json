@@ -2,7 +2,7 @@
 
 {
   "name": "@maesn/typescript-sdk",
-  "version": "0.8.34",
+  "version": "0.8.35",
   "exports": {
     ".": "./src/index.ts",
     "./node": "./src/node.ts",
