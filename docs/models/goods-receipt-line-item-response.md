@@ -11,10 +11,11 @@ let value: GoodsReceiptLineItemResponse = {
   description: "perfectly dwell and tighten before er at gullible which",
   itemId: null,
   itemName: "<value>",
+  itemNumber: "<value>",
   projectId: "<id>",
   purchaseOrderId: "<id>",
-  quantityOrdered: 1386.35,
-  quantityReceived: 1476.54,
+  quantityOrdered: 9190.79,
+  quantityReceived: 7525.38,
   updatedDate: "<value>",
 };
 ```
@@ -28,6 +29,7 @@ let value: GoodsReceiptLineItemResponse = {
 | `description`      | *string*           | :heavy_check_mark: | N/A                |
 | `itemId`           | *string*           | :heavy_check_mark: | N/A                |
 | `itemName`         | *string*           | :heavy_check_mark: | N/A                |
+| `itemNumber`       | *string*           | :heavy_check_mark: | N/A                |
 | `projectId`        | *string*           | :heavy_check_mark: | N/A                |
 | `purchaseOrderId`  | *string*           | :heavy_check_mark: | N/A                |
 | `quantityOrdered`  | *number*           | :heavy_check_mark: | N/A                |

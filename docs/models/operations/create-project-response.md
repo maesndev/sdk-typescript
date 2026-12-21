@@ -19,12 +19,19 @@ let value: CreateProjectResponse = {
     name: "<value>",
     number: "<value>",
     parentProjectId: "<id>",
+    projectTasks: [
+      {
+        id: "<id>",
+        name: "<value>",
+        number: "<value>",
+      },
+    ],
     status: "ACTIVE",
     startDate: "<value>",
     updatedDate: "<value>",
   },
   errors: {},
-  rawData: null,
+  rawData: {},
 };
 ```
 

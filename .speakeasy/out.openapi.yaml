@@ -3823,6 +3823,12 @@ paths:
           description: ID of the company (required for multi-company target systems)
           schema:
             type: string
+        - name: journalCode
+          required: false
+          in: query
+          description: Journal code
+          schema:
+            type: string
         - name: X-API-KEY
           description: API key
           in: header
@@ -3919,6 +3925,48 @@ paths:
         statusCodes:
           - 5XX
         retryConnectionErrors: true
+  /accounting/journalEntries/{journalEntryId}/book:
+    post:
+      operationId: bookJournalEntry
+      parameters:
+        - name: journalEntryId
+          required: true
+          in: path
+          schema:
+            type: string
+        - name: companyId
+          required: false
+          in: query
+          description: ID of the company (required for multi-company target systems)
+          schema:
+            type: string
+        - name: X-API-KEY
+          description: API key
+          in: header
+          schema:
+            type: string
+          x-speakeasy-name-override: apiKey
+        - name: X-ACCOUNT-KEY
+          description: Account key
+          in: header
+          schema:
+            type: string
+          x-speakeasy-name-override: accountKey
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/BookJournalEntryRequestDto'
+      responses:
+        "201":
+          description: Journal entry booked successfully
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/BaseResponseDto'
+      tags:
+        - accounting
   /accounting/offers:
     get:
       operationId: getOffers
@@ -9955,6 +10003,12 @@ paths:
           required: false
           schema:
             type: string
+        - name: cancelCallbackUrl
+          in: query
+          description: URL to redirect to if the user cancels authentication
+          required: false
+          schema:
+            type: string
         - name: include_signature
           in: query
           description: When set to true, appends a signature as a query parameter to the redirect URL.
@@ -12030,6 +12084,9 @@ components:
             - COMPANY
             - UNDEFINED
           nullable: true
+        currency:
+          type: string
+          nullable: true
         documentId:
           type: string
           nullable: true
@@ -12039,6 +12096,12 @@ components:
           items:
             $ref: '#/components/schemas/EmailAddress'
         number:
+          type: string
+          nullable: true
+        paymentMethodId:
+          type: string
+          nullable: true
+        paymentTermId:
           type: string
           nullable: true
         phoneNumbers:
@@ -15651,6 +15714,22 @@ components:
         - totalTaxAmount
         - transactionDate
         - updatedDate
+    ProjectTaskResponse:
+      type: object
+      properties:
+        id:
+          type: string
+          nullable: true
+        name:
+          type: string
+          nullable: true
+        number:
+          type: string
+          nullable: true
+      required:
+        - id
+        - name
+        - number
     ProjectResponseDto:
       type: object
       properties:
@@ -15841,6 +15920,10 @@ components:
         parentProjectId:
           type: string
           nullable: true
+        projectTasks:
+          type: array
+          items:
+            $ref: '#/components/schemas/ProjectTaskResponse'
         status:
           type: string
           enum:
@@ -15864,6 +15947,7 @@ components:
         - name
         - number
         - parentProjectId
+        - projectTasks
         - status
         - startDate
         - updatedDate
@@ -17205,6 +17289,8 @@ components:
           type: string
         paidDate:
           type: string
+        paymentReference:
+          type: string
         paymentTermsId:
           type: string
         status:
@@ -17440,6 +17526,9 @@ components:
         paidDate:
           type: string
           nullable: true
+        paymentReference:
+          type: string
+          nullable: true
         paymentTermsId:
           type: string
           nullable: true
@@ -17497,6 +17586,7 @@ components:
         - number
         - orderId
         - paidDate
+        - paymentReference
         - paymentTermsId
         - status
         - taskId
@@ -20162,6 +20252,9 @@ components:
         itemName:
           type: string
           nullable: true
+        itemNumber:
+          type: string
+          nullable: true
         projectId:
           type: string
           nullable: true
@@ -20183,6 +20276,7 @@ components:
         - description
         - itemId
         - itemName
+        - itemNumber
         - projectId
         - purchaseOrderId
         - quantityOrdered
@@ -21438,6 +21532,8 @@ components:
           enum:
             - CONTACT_PERSON
             - COMPANY
+        currency:
+          type: string
         documentId:
           type: string
         emailAddresses:
@@ -21445,6 +21541,10 @@ components:
           items:
             $ref: '#/components/schemas/CreateEmailAddress'
         number:
+          type: string
+        paymentMethodId:
+          type: string
+        paymentTermId:
           type: string
         phoneNumbers:
           type: array
@@ -22576,6 +22676,13 @@ components:
         unitAmount:
           type: number
         unitName:
+          type: string
+    BookJournalEntryRequestDto:
+      type: object
+      properties:
+        journalCode:
+          type: string
+        version:
           type: string
     CreatePaymentLine:
       type: object

@@ -20,12 +20,13 @@ let value: GetProjectsResponse = {
       name: "<value>",
       number: "<value>",
       parentProjectId: "<id>",
-      status: "CLOSED",
+      projectTasks: [],
+      status: "ACTIVE",
       startDate: null,
       updatedDate: null,
     },
   ],
-  errors: null,
+  errors: {},
   rawData: {},
 };
 ```

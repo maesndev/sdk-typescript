@@ -54,9 +54,12 @@ export type CreateContactRequestDto = {
   companyName?: string | undefined;
   contactPersons?: Array<CreateContactPerson> | undefined;
   contactType: CreateContactRequestDtoContactType;
+  currency?: string | undefined;
   documentId?: string | undefined;
   emailAddresses?: Array<CreateEmailAddress> | undefined;
   number?: string | undefined;
+  paymentMethodId?: string | undefined;
+  paymentTermId?: string | undefined;
   phoneNumbers?: Array<CreatePhoneNumber> | undefined;
   projectId?: string | undefined;
   role?: CreateContactRequestDtoRole | undefined;
@@ -82,9 +85,12 @@ export type CreateContactRequestDto$Outbound = {
   companyName?: string | undefined;
   contactPersons?: Array<CreateContactPerson$Outbound> | undefined;
   contactType: string;
+  currency?: string | undefined;
   documentId?: string | undefined;
   emailAddresses?: Array<CreateEmailAddress$Outbound> | undefined;
   number?: string | undefined;
+  paymentMethodId?: string | undefined;
+  paymentTermId?: string | undefined;
   phoneNumbers?: Array<CreatePhoneNumber$Outbound> | undefined;
   projectId?: string | undefined;
   role?: string | undefined;
@@ -102,9 +108,12 @@ export const CreateContactRequestDto$outboundSchema: z.ZodMiniType<
     companyName: z.optional(z.string()),
     contactPersons: z.optional(z.array(CreateContactPerson$outboundSchema)),
     contactType: CreateContactRequestDtoContactType$outboundSchema,
+    currency: z.optional(z.string()),
     documentId: z.optional(z.string()),
     emailAddresses: z.optional(z.array(CreateEmailAddress$outboundSchema)),
     number: z.optional(z.string()),
+    paymentMethodId: z.optional(z.string()),
+    paymentTermId: z.optional(z.string()),
     phoneNumbers: z.optional(z.array(CreatePhoneNumber$outboundSchema)),
     projectId: z.optional(z.string()),
     role: z.optional(CreateContactRequestDtoRole$outboundSchema),

@@ -1,19 +1,19 @@
 lockVersion: 2.0.0
 id: b4a29653-32d8-43f6-ba1e-9aa569fce206
 management:
-  docChecksum: b18936583cb4e375c40cd93d9a69144c
+  docChecksum: 6a1a9a215b679aafa297f0d5bac4c71d
   docVersion: "1.0"
-  speakeasyVersion: 1.814.3
-  generationVersion: 2.973.1
-  releaseVersion: 0.8.33
-  configChecksum: dd0d0b78164371699ca281a935d7edee
+  speakeasyVersion: 1.814.6
+  generationVersion: 2.973.6
+  releaseVersion: 0.8.34
+  configChecksum: 4cc0d493d54d581e8e1f600e0ce62209
   repoURL: https://github.com/maesndev/sdk-typescript.git
   installationURL: https://github.com/maesndev/sdk-typescript
   published: true
 persistentEdits:
-  generation_id: d4f36805-6f4a-4d8b-9108-788d61c54d97
-  pristine_commit_hash: 4304980b60b3cc252090d448afcf67db298f1b74
-  pristine_tree_hash: adeb9b2e6c13f2f0d8ce215ffd56f37729c3328b
+  generation_id: 282ce824-995e-43ad-bf6e-e05fa2c61726
+  pristine_commit_hash: 7f90b66d0bf07ac82c591bc82e95d2130c0841b6
+  pristine_tree_hash: 2962a60b645914ed7bfa9be131df772853096183
 features:
   typescript:
     additionalDependencies: 0.1.0
@@ -226,6 +226,10 @@ trackedFiles:
     id: 3612a7201bb5
     last_write_checksum: sha1:1e0d283834c9cb52b8cccd4ee01b4397b5392181
     pristine_git_object: 7c2899189b651afd1714e3e11c3f125b560ef139
+  docs/models/book-journal-entry-request-dto.md:
+    id: e0bed3a62261
+    last_write_checksum: sha1:931b9f032680c1b42e1f2fd517e35a142d798490
+    pristine_git_object: 17394b5faf4596c30bc3da46965fd120951a1e51
   docs/models/book-payment-request-dto-document-type.md:
     id: 68b0acadab58
     last_write_checksum: sha1:8ad727c0fd6c5eb644490dd7228c25f3fdc72315
@@ -288,8 +292,8 @@ trackedFiles:
     pristine_git_object: 524756c2588c885f0cdb6d9a158a6a47bd0b6292
   docs/models/booking-proposal-response-dto.md:
     id: 78005a9d9d18
-    last_write_checksum: sha1:6d3359adb11404e7d625004437852131221df4c8
-    pristine_git_object: de801d11d1eb61e863ba3b9feb793b91b875e902
+    last_write_checksum: sha1:ae213546ab6e1ddff79473483b539da2374a826c
+    pristine_git_object: 9bedcfb0e6512ab24db0d92b2d9e5cf4c078ab24
   docs/models/callback-url-registration-dto.md:
     id: 9e9a6e1412eb
     last_write_checksum: sha1:fbb71de1ef9c7f47265b3c35f7d6059314d67afe
@@ -360,8 +364,8 @@ trackedFiles:
     pristine_git_object: 53b304786f5c6a24ffc3758e2202ca199bd321d7
   docs/models/contact-response-dto.md:
     id: c7ccb374d2bf
-    last_write_checksum: sha1:082f5dac168cd5938a72e1e7077e22ce7f2388fa
-    pristine_git_object: 30f00efe9db34b18004221b12bd545a191c22a0f
+    last_write_checksum: sha1:cae58257a6b2c23007fa091a398d84732942e805
+    pristine_git_object: fd2e8bb7434205e81771326e2ab0a60f9817e2e3
   docs/models/contact.md:
     id: 1357414e5140
     last_write_checksum: sha1:3a7507474a505da7f4aa46e050c80120c5932cbf
@@ -464,8 +468,8 @@ trackedFiles:
     pristine_git_object: acf4b14929043f80fb4e3661dbad6eaf9cf2500b
   docs/models/create-booking-proposal-request-dto.md:
     id: 9a22ee84c451
-    last_write_checksum: sha1:a08e1569db76d358c854c45a5b8a9659777d5e1e
-    pristine_git_object: 5a0797a57971b9102b37b8439f32ee5e261ee602
+    last_write_checksum: sha1:dd79adb54623b0e4d14c5cabfd7fbf9bfdec42ae
+    pristine_git_object: d8bb71142dabaf5c305892029d2fd2bfab5a50cb
   docs/models/create-contact-address-country-code.md:
     id: 297abaf809a8
     last_write_checksum: sha1:a733085036030fdfd53cf1fa155998dabcdd9d66
@@ -524,8 +528,8 @@ trackedFiles:
     pristine_git_object: 548d3a051f36283a8b1d9d61084d791357ebd035
   docs/models/create-contact-request-dto.md:
     id: 31b1755447c5
-    last_write_checksum: sha1:c9d58c42fc9e66f1d673ba9bae0fa683f3d756b2
-    pristine_git_object: e8c816b33dcb059ef75ee4f71c5bd57edb46bff8
+    last_write_checksum: sha1:e02cadc5e655b00ad39f250729f05cfc19fc5377
+    pristine_git_object: 85b087988bb7e27c36e1b2ca09d528240f0ba91b
   docs/models/create-credit-note-line-item-request-dto-type.md:
     id: 77ec43ebe256
     last_write_checksum: sha1:3e03b9eda12ac4a7ccd9b759320c92f043f2e765
@@ -948,12 +952,12 @@ trackedFiles:
     pristine_git_object: fba07a8e635ad073a49be37b5c10d112c07e6758
   docs/models/goods-receipt-line-item-response.md:
     id: f29fce236e1c
-    last_write_checksum: sha1:2971f6cfd9c3010575a292d21b79d4da00c478d0
-    pristine_git_object: 0a8d483fee22d057225850cbd28d75a5aeb634fd
+    last_write_checksum: sha1:3ff48e61e130a65c2de816b653a1320f8952a535
+    pristine_git_object: c599b783a88c2a2ed24f046aa5994ee2e464ca5d
   docs/models/goods-receipt-response-dto.md:
     id: 7d444d47c53d
-    last_write_checksum: sha1:4b7636d53f2fe4524f56acb008a572747d82688b
-    pristine_git_object: 11f51b6b08022b6bb50b4d257c48025f9dc845b2
+    last_write_checksum: sha1:9b0c78be0afd4d4a43de1a6281362d298f3b86e3
+    pristine_git_object: 6fe2e10da43bfa156c803d3a8eeaaa41b952f27a
   docs/models/headers.md:
     id: 0ec0ab95b977
     last_write_checksum: sha1:7504f06eae76c2061b6f266e4ce5ee9e3d5d149d
@@ -1150,6 +1154,14 @@ trackedFiles:
     id: db7b558c9eac
     last_write_checksum: sha1:aa5cda2d9317eaf095f28d60e60ce07f4bf35e54
     pristine_git_object: 2068837954c714fe346c3ffd75a181a50a541ce9
+  docs/models/operations/book-journal-entry-globals.md:
+    id: e8e55e17bad7
+    last_write_checksum: sha1:df35cb35da9b9dd61fbf7904dd1e9766db0e5307
+    pristine_git_object: 256086829e6101e8b6b046025d858e18efb6f6ee
+  docs/models/operations/book-journal-entry-request.md:
+    id: e036fe9e444e
+    last_write_checksum: sha1:5a3cebac2984375fa27bfcec62ca9b80779f9952
+    pristine_git_object: a11aad92e6f3edaacb151a17df65803b217f2009
   docs/models/operations/book-payment-globals.md:
     id: d115ba02490b
     last_write_checksum: sha1:03f7d51cf1737fffd047efe7551f69033c35f9b1
@@ -1408,8 +1420,8 @@ trackedFiles:
     pristine_git_object: 449af6bc280a65b52907322cd3769376262a2b61
   docs/models/operations/create-booking-proposal-response.md:
     id: 77be172adbe5
-    last_write_checksum: sha1:0dc21d65cc48814dbef52d9fd31f4cda04d273e4
-    pristine_git_object: fab4dd2409199ab14aa7b9b12bf9228605a30af1
+    last_write_checksum: sha1:5422c38f58d5df406084a12bede764e57cb729c8
+    pristine_git_object: 94998c1c27a695220d0175390cc6c30f13f339b0
   docs/models/operations/create-booking-proposal-v2-booking-type.md:
     id: 047c6cb26116
     last_write_checksum: sha1:214f66998cce3b4a0a1ee93c4b44e30fd6ae8fd7
@@ -1880,8 +1892,8 @@ trackedFiles:
     pristine_git_object: 83e6c80387e02242429d3bb40b5ac5ed9886c12e
   docs/models/operations/create-journal-entry-attachments-request.md:
     id: eb9321a35529
-    last_write_checksum: sha1:3c54b2c936b9758cdd1a115d1bd0bcf0ffccdff7
-    pristine_git_object: 835411b6e60dfe1365dc625423f183198130f364
+    last_write_checksum: sha1:eab06c385be4a34471a173d99a5f717b275e86e1
+    pristine_git_object: fa6b1e66938eba7f0243e697d221b7b341ca4a5d
   docs/models/operations/create-journal-entry-attachments-response.md:
     id: 75ab0398b55a
     last_write_checksum: sha1:fdc44d95342705e56de0044bba3929a5deb80d68
@@ -2120,8 +2132,8 @@ trackedFiles:
     pristine_git_object: 55cb013f95c4d53c4b7bbfa92ba6eaf35142df5c
   docs/models/operations/create-project-response.md:
     id: 2e5718455cf2
-    last_write_checksum: sha1:e17a9a0a3d8026cb90a176da86677cab4dc5ce89
-    pristine_git_object: 7d870c5a27637f9e9ff099aaa93d66bf7de54714
+    last_write_checksum: sha1:d39ca9ff4e5aaa0a2e3b157e082e39a91f595c86
+    pristine_git_object: 0c13eaaeab50706491fc205422dc36c12d172309
   docs/models/operations/create-sales-order-async-errors.md:
     id: 5aa5d8bed9fa
     last_write_checksum: sha1:efaecd18090c70fa7bc6c3e2f90947c832bc7fc2
@@ -2976,8 +2988,8 @@ trackedFiles:
     pristine_git_object: dc732d0a47de3e338e8e0e8577b852efdc4b7f55
   docs/models/operations/get-booking-proposal-response.md:
     id: 27c4da36778d
-    last_write_checksum: sha1:8da46c82ecb46356e55bfc46f493848e4191ea5d
-    pristine_git_object: 994cbb15926bc3d4a4c979038bd1a42f66576c3e
+    last_write_checksum: sha1:f05992e200623be8067bcb0f73be748c0a61e734
+    pristine_git_object: f8f5345733d14edb0b7e59c91cbf7b87bcbd9e13
   docs/models/operations/get-booking-proposals-booking-type.md:
     id: 2cce652d2134
     last_write_checksum: sha1:26a454991ffe1b3c472e6f97ab2ce705bf07bb29
@@ -3812,8 +3824,8 @@ trackedFiles:
     pristine_git_object: 31baecfa1e5d9c2389ea9b9d21d651864891bda1
   docs/models/operations/get-goods-receipt-line-item-response.md:
     id: acce63257be6
-    last_write_checksum: sha1:74239e785677c78ade5ca0a9f8fd4cd8a28851d9
-    pristine_git_object: f2b8cf65aa7d4637f258ce718fee701c30ec6ecd
+    last_write_checksum: sha1:43b421300a85664cc47a2a37fd82f351fde6314b
+    pristine_git_object: 5695e0f254fca8dcce89b6bc9158ea4ab12330f0
   docs/models/operations/get-goods-receipt-line-items-errors.md:
     id: 37a5e95eeed9
     last_write_checksum: sha1:c64e2364fff9ad849d4b3121dc91b681567dfdf1
@@ -3892,8 +3904,8 @@ trackedFiles:
     pristine_git_object: f87f02ee94ede7065fafe6e7facf0f43eac6b2e4
   docs/models/operations/get-goods-receipts-response.md:
     id: c6390a690092
-    last_write_checksum: sha1:73454e1d56587e2fc42ba5d99e3bdb46827ca5af
-    pristine_git_object: a7ac48f66706d90fa4e39ae83424eefa9e33ec40
+    last_write_checksum: sha1:9bf453955433177925f1645cb4b809f95974872d
+    pristine_git_object: b98c80ef9f224950cf43f36f4e76935166c873eb
   docs/models/operations/get-invoice-document-errors.md:
     id: abc8a4827239
     last_write_checksum: sha1:06496b421797f71f457dfa97a409381a822e4e17
@@ -4724,8 +4736,8 @@ trackedFiles:
     pristine_git_object: 7f72953de24909205e7ae421c921f87a8afb0d7d
   docs/models/operations/get-project-response.md:
     id: 70527c203028
-    last_write_checksum: sha1:7503a2c61d85f034a7c0b4928baf0c1edcf55dd8
-    pristine_git_object: 94eae69a1a9723917a769d1da123ff7d65ad8a0d
+    last_write_checksum: sha1:3072dc7498d4336e2379f5ae84571d6693ecf50f
+    pristine_git_object: 965245aa6bb4638c3bd2a77f9cb371282db30954
   docs/models/operations/get-projects-async-errors.md:
     id: aa005693a12a
     last_write_checksum: sha1:bc009c6e35375a452a9ce48d75eab3985fd5bdde
@@ -4784,8 +4796,8 @@ trackedFiles:
     pristine_git_object: 1b27fbce4c69a92802d5639d30421cab5f133727
   docs/models/operations/get-projects-response.md:
     id: 2794cff98565
-    last_write_checksum: sha1:53b43b519293e8420e78d475a8a1fb1ef7d2a7aa
-    pristine_git_object: 0b9a86df8a17591de24ea71c5074335e86fd54d8
+    last_write_checksum: sha1:ab0e31e2d7da0e4381a477b85934d54110e5be16
+    pristine_git_object: 4f738b6c31287585a9eb0888c9ae92ba683486d2
   docs/models/operations/get-purchase-order-errors.md:
     id: b39f2ca25fd3
     last_write_checksum: sha1:003c2a646750fe16cb665fd1a6f8fba84b50c6ca
@@ -6000,8 +6012,8 @@ trackedFiles:
     pristine_git_object: 0481206ffcc1855523cb278480e8bdfb5deebaca
   docs/models/operations/update-booking-proposal-response.md:
     id: 6f489f3c7402
-    last_write_checksum: sha1:f4ba696fea895db693abd74c0cc5758e02444e5c
-    pristine_git_object: 294380a601ed3a45ec35a0d4554540543f912cbc
+    last_write_checksum: sha1:c72634b11bd81225b3036a214159c73fab1ccd35
+    pristine_git_object: e96c0b3304f569a1a29a178ae4da19eb1b9b8507
   docs/models/operations/update-customer-errors.md:
     id: 5e3b1649ab2f
     last_write_checksum: sha1:d0285339b15a9faa36b7fddcc91256a108d8bf5f
@@ -6340,8 +6352,12 @@ trackedFiles:
     pristine_git_object: 4ab9095c00e024945623a050ba1225701fb4f596
   docs/models/project-response-dto.md:
     id: 42a6a1d832c2
-    last_write_checksum: sha1:7c42f0b37f4a26ddbb3f51746433e6c1ba594cb9
-    pristine_git_object: 2514e0de413fd22549523140e38e1766f2cd61be
+    last_write_checksum: sha1:51ddcda432b2c05c3f8e8493c8e23f2ace850b52
+    pristine_git_object: db89f812e8bb93a77854add9b01ab00ab36d2f54
+  docs/models/project-task-response.md:
+    id: 9dba12080df4
+    last_write_checksum: sha1:6e8846f306defa08a5d5d3c2ac72a72a95bb76c3
+    pristine_git_object: 00c0862b5a34671484959f42cedb8f17f2131d5d
   docs/models/purchase-order-line-item-response-dto.md:
     id: 95c1838cf37e
     last_write_checksum: sha1:17c93e6edfa9de0c132332dd47f5c30de1aed05c
@@ -6516,8 +6532,8 @@ trackedFiles:
     pristine_git_object: 22dd5f08bac5ea8e40e42de4ebb0a5876ef875c5
   docs/sdks/accounting/README.md:
     id: 6abb8976ed95
-    last_write_checksum: sha1:f4bc5144c95b8e5d31e870ce1cfcf78ea2170d78
-    pristine_git_object: c251c6484daac37f426145a33145b1c09bf63516
+    last_write_checksum: sha1:4c652e99f24afd6b802246882817e6206db9af4e
+    pristine_git_object: 7f36f18c6e4106f228b9ed02670efe81504228d2
   docs/sdks/accountingv2/README.md:
     id: 24a9f287e358
     last_write_checksum: sha1:500b8cea57ac71e42f511ba1868fbbcbcf756650
@@ -6560,16 +6576,20 @@ trackedFiles:
     pristine_git_object: 620f120672c2be3445356aaae6d877d4d89c43d5
   jsr.json:
     id: 7f6ab7767282
-    last_write_checksum: sha1:bce262132cb993b21bd66f93ca44a5a2ae829263
-    pristine_git_object: 3b7689f4da299073659b2527a548118554d73645
+    last_write_checksum: sha1:de57142881973b86e996afea51ec17fe9e90412a
+    pristine_git_object: da43e30ff3b1060a0bf8ad204d411756ffc65fbc
   package.json:
     id: 7030d0b2f71b
-    last_write_checksum: sha1:436352dd27ec7297123019ec324d208266f3a386
-    pristine_git_object: ec5a237c0a03fb66098a98bc71b892f634123052
+    last_write_checksum: sha1:9f71436c3feb48b8bb6c028a66b40240470e2532
+    pristine_git_object: d3707f4b61a060203ea6812967d352ef83cf4beb
   src/core.ts:
     id: f431fdbcd144
     last_write_checksum: sha1:2eff2a6c77b0c787da6418de861acc36733c433a
     pristine_git_object: 0b301e382f10eb23853d0d660c4edf0d267b0a77
+  src/funcs/accounting-book-journal-entry.ts:
+    id: 45e2df156795
+    last_write_checksum: sha1:222281702c4ed9131aee5651c5d12b4f648b6b5c
+    pristine_git_object: fac455bd8c276173f42f42793bdaa4eb2660ccf9
   src/funcs/accounting-book-payment.ts:
     id: 07860d514892
     last_write_checksum: sha1:8e409d9693d15f4aa8097fe79aee871758d9b781
@@ -6652,8 +6672,8 @@ trackedFiles:
     pristine_git_object: 9a51433f62efaf5206fb0ae76aa065c1377e7097
   src/funcs/accounting-create-journal-entry-attachments.ts:
     id: 0a44554320b0
-    last_write_checksum: sha1:22f9b81e26e62484214d872480ff9a69905709c6
-    pristine_git_object: cf2f86d81d94415d476b36c5e851d4bfb5e6b0ed
+    last_write_checksum: sha1:273d5717cf1d643b8f24a53a5f3290dc93027f81
+    pristine_git_object: 26010b69c1d239dbd9ccb087c26f37eef29d9d50
   src/funcs/accounting-create-journal-entry.ts:
     id: 86dcd5aec1ab
     last_write_checksum: sha1:ec3ddc58e73177c24b1c908ab71d4bd696b755c1
@@ -7316,8 +7336,8 @@ trackedFiles:
     pristine_git_object: 44be0eae8246521b230e8e711a88eff738fc015d
   src/lib/config.ts:
     id: 320761608fb3
-    last_write_checksum: sha1:5fb5da5c3b771be927085def463b010245953cae
-    pristine_git_object: d9813eeff736d1231c26bd9c6478f11dba288c11
+    last_write_checksum: sha1:5b71f3d915221b525ac94867fd9731120dd8dc88
+    pristine_git_object: 0a84e3fbb9665ac92a5b08c2343f37f1592ac999
   src/lib/encodings.ts:
     id: 3bd8ead98afd
     last_write_checksum: sha1:d49408b88c0328b6ff59dc02466fc956dfd3c706
@@ -7430,6 +7450,10 @@ trackedFiles:
     id: 344394d68863
     last_write_checksum: sha1:113bad33cbf8b368b9c2a6553b0da63888983248
     pristine_git_object: 5f6da05c3c316384c4094d91d34a3f5254e806bb
+  src/models/book-journal-entry-request-dto.ts:
+    id: 89bca06fcb7f
+    last_write_checksum: sha1:0ef482bdc138e096338cadc56ccee975fd523d66
+    pristine_git_object: 0398cf5fb81068eaba2d90ec67b2c242144f3ec3
   src/models/book-payment-request-dto.ts:
     id: c004f62e6234
     last_write_checksum: sha1:aa46a0a8e51f33488b6f5c7a778580ed15811918
@@ -7460,8 +7484,8 @@ trackedFiles:
     pristine_git_object: ced03d9841ad6cc2117d4c177c231f43dbe58081
   src/models/booking-proposal-response-dto.ts:
     id: 1b5ae8303d77
-    last_write_checksum: sha1:9968e94ad77dacf8ceefad94da7a7bee1f466532
-    pristine_git_object: cd794b0cf15a221cc7cc193f3be5587c8f6385e4
+    last_write_checksum: sha1:ce1000ed84c5e3b6600c259cdcb7f3cf76cd9318
+    pristine_git_object: 399573fb702a5f38fe3e4519f7f28d2e8c74fd58
   src/models/callback-url-registration-dto.ts:
     id: 10e30b0b088b
     last_write_checksum: sha1:2fa6a5091ba48644bd87c09278696718f1592bbc
@@ -7504,8 +7528,8 @@ trackedFiles:
     pristine_git_object: 507872f29daf36509bb9c22bb536686a69f7e368
   src/models/contact-response-dto.ts:
     id: dd4172f051db
-    last_write_checksum: sha1:6bb229e7ffd48e5c7823cb57a120a8214e17d9e3
-    pristine_git_object: 818d60d0a8f3f81e356d82f6166fe818d503e204
+    last_write_checksum: sha1:3d2e45f184bad7dbd17c270781d12da6c088aac1
+    pristine_git_object: b366220071e9c13abf49f3850480152ae91e0cfa
   src/models/create-account-request-dto.ts:
     id: a61b16bf83c7
     last_write_checksum: sha1:b584cead6780fd909220ef6a0ca9247576d12376
@@ -7544,8 +7568,8 @@ trackedFiles:
     pristine_git_object: ee120db078755cb40e9e1ebf41794e660aaf0322
   src/models/create-booking-proposal-request-dto.ts:
     id: b764fdc0a724
-    last_write_checksum: sha1:1aee7aada25ce14b31ea037a4b9ae45da08aac38
-    pristine_git_object: 86bdfa5d28aa75d8d1497bb6587df3135231e80b
+    last_write_checksum: sha1:370033366310135c0f6e80203b25506e3b9da531
+    pristine_git_object: 7e0f0d8ce0a5f869d30e3f2ec2477f52d2a53ccb
   src/models/create-contact-address-v2.ts:
     id: 82637105be25
     last_write_checksum: sha1:0561d9958fdfba54fc2b9cceb3c09b0a10c382ba
@@ -7572,8 +7596,8 @@ trackedFiles:
     pristine_git_object: 2c0105a2d238470f5f879447849e800878b23e65
   src/models/create-contact-request-dto.ts:
     id: 3508c2b9e72a
-    last_write_checksum: sha1:a203b58881113deccd7889d5f37025a86779c862
-    pristine_git_object: 4b3286c2d0715bb1080e486499d5410330e396f8
+    last_write_checksum: sha1:69c85e32c8b19baaf228159b0e2d93124b07f1de
+    pristine_git_object: 3f71a527ec2749229b8ad137e4049e6f0978891e
   src/models/create-credit-note-line-item-request-dto.ts:
     id: 5bf67368236d
     last_write_checksum: sha1:db205b1ac383989a2ade524c8656d0d94b0cda6a
@@ -7796,16 +7820,16 @@ trackedFiles:
     pristine_git_object: def1b5d37b31ff6eb32aac9e7c0847eccee868e5
   src/models/goods-receipt-line-item-response.ts:
     id: 16efb14a8882
-    last_write_checksum: sha1:2ea6b3d5230d1e72cfc9d45fa4813030baa6f1ec
-    pristine_git_object: b11d954ac2e5f7e96ae3a78a47489d16fb192ea8
+    last_write_checksum: sha1:b779c3aecbc92ce5d23195331a597e209b4aab6b
+    pristine_git_object: 8420dfeea1e9656b1ab462901d29112b435fdbf3
   src/models/goods-receipt-response-dto.ts:
     id: 2b2c330024d0
     last_write_checksum: sha1:3f5c4789a4c13529aaf44ada19ece9a68714dfa7
     pristine_git_object: 3318ccc0e0e145fc64a41fe580dc4806c90bc893
   src/models/index.ts:
     id: f93644b0f37e
-    last_write_checksum: sha1:e00daf34229924ccd2985c11c7c9c76b85f293ef
-    pristine_git_object: b28d8e681219109937aae6f609fe0bf9dcd9f7e5
+    last_write_checksum: sha1:f3dd63d75a7168521ac43001ce4e9414666dd9e5
+    pristine_git_object: 52c71e4b83dff9e95e9daaa00bb3c9308e4f10dd
   src/models/information-response-dto.ts:
     id: 8761a5569682
     last_write_checksum: sha1:f5c1081417d54dbd20e273ceb7bb474b361a86bf
@@ -7878,6 +7902,10 @@ trackedFiles:
     id: afa3bbc00805
     last_write_checksum: sha1:5f0fea1ff255a04e0f83cc5d6a2abff632a6a667
     pristine_git_object: 0e01e9fbad87101561529aec553c14450f22bf16
+  src/models/operations/book-journal-entry.ts:
+    id: 9a0442c6ec1f
+    last_write_checksum: sha1:5a493916f9414b765dd10065d2ea8a3ffcf3b722
+    pristine_git_object: 2b99554e75f16f475da6765aaccd1cc269af4e41
   src/models/operations/book-payment.ts:
     id: afeeb0d4190b
     last_write_checksum: sha1:e7a929295dc2356630576aed29a0953313d1e3c2
@@ -7980,8 +8008,8 @@ trackedFiles:
     pristine_git_object: dd255b27ea97028c0117d57dec3681e23550bc1c
   src/models/operations/create-journal-entry-attachments.ts:
     id: 8fda98887c62
-    last_write_checksum: sha1:262bac1aed9680cf17777d2307a1cd236ebfbc4f
-    pristine_git_object: 4262dbebce980d0b31dfae6859e5685c5adecad1
+    last_write_checksum: sha1:6a08241938a9881f5136c0ee37cb93dd98c8152c
+    pristine_git_object: 8f43eaa8af88205f2fdd54238714cbd771e04cb3
   src/models/operations/create-journal-entry.ts:
     id: 307734c4bf4b
     last_write_checksum: sha1:3604697124781737783348c3030f16927c595ca6
@@ -8488,8 +8516,8 @@ trackedFiles:
     pristine_git_object: 856777ab25fe208e5d4ec6bc37a93b16bb12544e
   src/models/operations/index.ts:
     id: 0d9ffaf774d2
-    last_write_checksum: sha1:775b131fbf02c83af80fbe293e278ffa8c460699
-    pristine_git_object: efb59c3234c2448761e4147c14fb0fed2d20e982
+    last_write_checksum: sha1:defd054f0628b5b5513801b1969e17b6592aa958
+    pristine_git_object: 38fbd043663ae1a3ede21bb08ed505bca213c597
   src/models/operations/patch-bank-account.ts:
     id: 7388ad09fe01
     last_write_checksum: sha1:565a658a2547f7bbcab3992a9ee1bc853275147c
@@ -8668,8 +8696,12 @@ trackedFiles:
     pristine_git_object: af19980dba12908639d29401a34cf224ed0462dc
   src/models/project-response-dto.ts:
     id: 0b0f1f78a035
-    last_write_checksum: sha1:b081cca94eaf9c1042cff973571a09a7b109244a
-    pristine_git_object: cef12e013938b5d22c03a5a6272b62e4c57131a9
+    last_write_checksum: sha1:f207834306c1162317414524751af9ba52c06f39
+    pristine_git_object: 24913bfebf90c2beb392d0f066be7501eadcd493
+  src/models/project-task-response.ts:
+    id: cb6a2b017c8e
+    last_write_checksum: sha1:a53732b70a5a10e15a3d3ad47c69226cf3109d4d
+    pristine_git_object: e2ad08f4fee598cc06ba63bacda4f444d71ffd8d
   src/models/purchase-order-line-item-response-dto.ts:
     id: 2c88c73b47f0
     last_write_checksum: sha1:b39008621eb5c005e8385b767e204a06040c9eda
@@ -8784,12 +8816,12 @@ trackedFiles:
     pristine_git_object: 321ceb160da6038dd8f1866f40ae80e8f9d278cd
   src/sdk/accounting.lazy.ts:
     id: cfdad301aa1b
-    last_write_checksum: sha1:3c9b627a08365395e7939943cd5760c10cd6f96d
-    pristine_git_object: 3426328377c9342e7cb95b888dcfe9be36ddf9e8
+    last_write_checksum: sha1:e6a58a7de7be9fcc55fbc9f801b2fc60ed572f44
+    pristine_git_object: 43c55f4cb7493320241607ad3d0bd21df65fdccd
   src/sdk/accounting.ts:
     id: e0128a734bc9
-    last_write_checksum: sha1:61ed5b0236af93794c064e9726de9f9baeca9888
-    pristine_git_object: 0bd76c08aa94a003827cc8c1fed9f4b458c6209c
+    last_write_checksum: sha1:cf1169cc7028d6ea13c71cb7b2b6bd68041780e3
+    pristine_git_object: 450bd9c22eee07386c156598f0a68646262ed2d4
   src/sdk/auth.lazy.ts:
     id: 9a5b6fec2211
     last_write_checksum: sha1:d070f597a5b4fecf183f614a65b21568d4125d2d
@@ -9387,7 +9419,7 @@ examples:
         "200":
           application/json: {"meta": {"warnings": ["<value 1>"], "pagination": {"total": 5118.75, "perPage": 6909.88, "currentPage": 1877.33, "totalPages": 5259.96}}, "data": {"id": "<id>", "code": "<value>", "createdDate": "<value>", "contactId": "<id>", "currency": "MNT", "description": "crank er between pfft impish yowza orchestrate", "endDate": "<value>", "name": "<value>", "number": "<value>", "parentProjectId": "<id>", "status": "CLOSED", "startDate": "<value>", "updatedDate": "<value>"}, "errors": {}, "rawData": {}}
         "201":
-          application/json: {"data": {"id": "<id>", "code": "<value>", "createdDate": "<value>", "contactId": "<id>", "currency": "BDT", "description": "ugh far ick duh lifestyle warmly", "endDate": "<value>", "name": "<value>", "number": "<value>", "parentProjectId": "<id>", "status": "ACTIVE", "startDate": "<value>", "updatedDate": "<value>"}, "errors": {}, "rawData": {}}
+          application/json: {"data": {"id": "<id>", "code": "<value>", "createdDate": "<value>", "contactId": "<id>", "currency": "BDT", "description": "ugh far ick duh lifestyle warmly", "endDate": "<value>", "name": "<value>", "number": "<value>", "parentProjectId": "<id>", "projectTasks": [{"id": "<id>", "name": "<value>", "number": "<value>"}], "status": "ACTIVE", "startDate": "<value>", "updatedDate": "<value>"}, "errors": {}, "rawData": {}}
   getProject:
     speakeasy-default-get-project:
       parameters:
@@ -9395,7 +9427,7 @@ examples:
           projectId: "<id>"
       responses:
         "200":
-          application/json: {"data": {"id": "<id>", "code": "<value>", "createdDate": "<value>", "contactId": "<id>", "currency": "COP", "description": "er earth whole noon", "endDate": "<value>", "name": "<value>", "number": "<value>", "parentProjectId": "<id>", "status": "CLOSED", "startDate": "<value>", "updatedDate": "<value>"}, "errors": {}, "rawData": {}}
+          application/json: {"data": {"id": "<id>", "code": "<value>", "createdDate": "<value>", "contactId": "<id>", "currency": "COP", "description": "er earth whole noon", "endDate": "<value>", "name": "<value>", "number": "<value>", "parentProjectId": "<id>", "projectTasks": [{"id": "<id>", "name": "<value>", "number": "<value>"}], "status": "CLOSED", "startDate": "<value>", "updatedDate": "<value>"}, "errors": {}, "rawData": {}}
   getSalesOrders:
     speakeasy-default-get-sales-orders:
       responses:
@@ -9581,7 +9613,7 @@ examples:
         "200":
           application/json: {"meta": {"warnings": ["<value 1>", "<value 2>", "<value 3>"], "pagination": {"total": 6005.34, "perPage": 5498.64, "currentPage": 8539.32, "totalPages": 3800.38}}, "data": {"id": "<id>", "accountName": "<value>", "addresses": [], "bankAccountId": "<id>", "bankAccountNumber": 8578, "bankCode": "<value>", "bic": "<value>", "bookingProposalDate": "<value>", "bookingType": "BILL", "contactAccountNumber": 9047.25, "contactId": "<id>", "contactName": "<value>", "createdDate": "<value>", "currency": "Tugrik", "deliveryDate": "<value>", "discountPaymentDate": "<value>", "discountPaymentDate2": "<value>", "dueDate": "<value>", "files": ["<value 1>", "<value 2>", "<value 3>"], "journalCode": "<value>", "iban": "DE15053301731006007009", "isPaymentOrder": true, "ledgerName": "<value>", "lineItems": [{"id": "<id>", "accountCode": "<value>", "accountId": "<id>", "accountName": "<value>", "accountNumber": 1284.31, "bookingTaxCode": "<value>", "createdDate": "<value>", "description": "etch duh till valentine railway unnecessarily quintessential", "dimension1": "<value>", "dimension2": "<value>", "discountAmount": 2383.85, "discountAmount2": 6046.96, "discountPercentage": 720.83, "discountPercentage2": 772.48, "taxCode": "<value>", "taxRatePercentage": 6123.87, "totalGrossAmount": 6308.34, "totalNetAmount": 6295.95, "type": "SERVICES", "updatedDate": "<value>"}], "notes": "<value>", "number": "<value>", "orderId": "<id>", "paidDate": "<value>", "paymentTermsId": "<id>", "status": "DISPUTED", "taskId": "<id>", "totalGrossAmount": 311.68, "updatedDate": "<value>", "vatId": "<id>"}, "errors": {}, "rawData": {}}
         "201":
-          application/json: {"data": {"id": "<id>", "accountName": "<value>", "addresses": [{}], "bankAccountId": "<id>", "bankAccountNumber": 8578, "bankCode": "<value>", "bic": "<value>", "bookingProposalDate": "<value>", "bookingType": "CREDIT_NOTE", "contactAccountNumber": 8317.05, "contactId": "<id>", "contactName": "<value>", "createdDate": "<value>", "currency": "Hong Kong Dollar", "deliveryDate": "<value>", "discountPaymentDate": "<value>", "discountPaymentDate2": null, "dueDate": "<value>", "files": ["<value 1>", "<value 2>", "<value 3>"], "journalCode": "<value>", "iban": "BE33127009908005", "isPaymentOrder": false, "ledgerName": "<value>", "lineItems": [], "notes": "<value>", "number": "<value>", "orderId": "<id>", "paidDate": "<value>", "paymentTermsId": "<id>", "status": "OPEN", "taskId": "<id>", "totalGrossAmount": 1249.27, "updatedDate": "<value>", "vatId": "<id>"}, "errors": null, "rawData": {}}
+          application/json: {"data": {"id": "<id>", "accountName": "<value>", "addresses": [{}], "bankAccountId": "<id>", "bankAccountNumber": 8578, "bankCode": "<value>", "bic": "<value>", "bookingProposalDate": "<value>", "bookingType": "CREDIT_NOTE", "contactAccountNumber": 8317.05, "contactId": "<id>", "contactName": "<value>", "createdDate": "<value>", "currency": "Hong Kong Dollar", "deliveryDate": "<value>", "discountPaymentDate": "<value>", "discountPaymentDate2": null, "dueDate": "<value>", "files": ["<value 1>", "<value 2>", "<value 3>"], "journalCode": "<value>", "iban": "BE33127009908005", "isPaymentOrder": false, "ledgerName": "<value>", "lineItems": [], "notes": "<value>", "number": "<value>", "orderId": "<id>", "paidDate": "<value>", "paymentReference": "<value>", "paymentTermsId": "<id>", "status": "OPEN", "taskId": "<id>", "totalGrossAmount": 1249.27, "updatedDate": "<value>", "vatId": "<id>"}, "errors": null, "rawData": {}}
   getBookingProposal:
     speakeasy-default-get-booking-proposal:
       parameters:
@@ -9589,7 +9621,7 @@ examples:
           bookingProposalId: "<id>"
       responses:
         "200":
-          application/json: {"data": {"id": "<id>", "accountName": "<value>", "addresses": [], "bankAccountId": "<id>", "bankAccountNumber": 4499.29, "bankCode": null, "bic": null, "bookingProposalDate": "<value>", "bookingType": "DOWN_PAYMENT", "contactAccountNumber": 8709.23, "contactId": "<id>", "contactName": "<value>", "createdDate": "<value>", "currency": "Bermudian Dollar (customarily known as Bermuda Dollar)", "deliveryDate": "<value>", "discountPaymentDate": "<value>", "discountPaymentDate2": null, "dueDate": null, "files": [], "journalCode": "<value>", "iban": "BG25ANBB700242GN44I12H", "isPaymentOrder": false, "ledgerName": null, "lineItems": [], "notes": null, "number": "<value>", "orderId": "<id>", "paidDate": "<value>", "paymentTermsId": "<id>", "status": "DRAFT", "taskId": "<id>", "totalGrossAmount": 3960.32, "updatedDate": "<value>", "vatId": "<id>"}, "errors": {}, "rawData": {}}
+          application/json: {"data": {"id": "<id>", "accountName": "<value>", "addresses": [], "bankAccountId": "<id>", "bankAccountNumber": 4499.29, "bankCode": null, "bic": null, "bookingProposalDate": "<value>", "bookingType": "DOWN_PAYMENT", "contactAccountNumber": 8709.23, "contactId": "<id>", "contactName": "<value>", "createdDate": "<value>", "currency": "Bermudian Dollar (customarily known as Bermuda Dollar)", "deliveryDate": "<value>", "discountPaymentDate": "<value>", "discountPaymentDate2": null, "dueDate": null, "files": [], "journalCode": "<value>", "iban": "BG25ANBB700242GN44I12H", "isPaymentOrder": false, "ledgerName": null, "lineItems": [], "notes": null, "number": "<value>", "orderId": "<id>", "paidDate": "<value>", "paymentReference": "<value>", "paymentTermsId": "<id>", "status": "DRAFT", "taskId": "<id>", "totalGrossAmount": 3960.32, "updatedDate": "<value>", "vatId": "<id>"}, "errors": {}, "rawData": {}}
   getBookingProposalDocument:
     speakeasy-default-get-booking-proposal-document:
       parameters:
@@ -9729,7 +9761,7 @@ examples:
           lineItemId: "<id>"
       responses:
         "200":
-          application/json: {"data": {"id": "<id>", "createdDate": "<value>", "description": "the till quit utilization exaggerate", "itemId": "<id>", "itemName": "<value>", "projectId": "<id>", "purchaseOrderId": null, "quantityOrdered": 7140.89, "quantityReceived": 1707.87, "updatedDate": "<value>"}, "errors": {}, "rawData": {}}
+          application/json: {"data": {"id": "<id>", "createdDate": "<value>", "description": "the till quit utilization exaggerate", "itemId": "<id>", "itemName": "<value>", "itemNumber": "<value>", "projectId": "<id>", "purchaseOrderId": null, "quantityOrdered": 7140.89, "quantityReceived": 1707.87, "updatedDate": "<value>"}, "errors": {}, "rawData": {}}
   getUnits:
     speakeasy-default-get-units:
       responses:
@@ -10331,7 +10363,7 @@ examples:
         multipart/form-data: {}
       responses:
         "200":
-          application/json: {"data": {"id": "<id>", "accountName": "<value>", "addresses": [{}], "bankAccountId": "<id>", "bankAccountNumber": 2819.33, "bankCode": "<value>", "bic": "<value>", "bookingProposalDate": "<value>", "bookingType": "OTHER", "contactAccountNumber": 5028.65, "contactId": "<id>", "contactName": "<value>", "createdDate": "<value>", "currency": "Egyptian Pound", "deliveryDate": "<value>", "discountPaymentDate": "<value>", "discountPaymentDate2": "<value>", "dueDate": "<value>", "files": ["<value 1>"], "journalCode": "<value>", "iban": "HR7000292780017496070", "isPaymentOrder": false, "ledgerName": "<value>", "lineItems": null, "notes": "<value>", "number": "<value>", "orderId": "<id>", "paidDate": "<value>", "paymentTermsId": "<id>", "status": "SUBMITTED", "taskId": "<id>", "totalGrossAmount": 3949.75, "updatedDate": "<value>", "vatId": "<id>"}, "errors": {}, "rawData": {}}
+          application/json: {"data": {"id": "<id>", "accountName": "<value>", "addresses": [{}], "bankAccountId": "<id>", "bankAccountNumber": 2819.33, "bankCode": "<value>", "bic": "<value>", "bookingProposalDate": "<value>", "bookingType": "OTHER", "contactAccountNumber": 5028.65, "contactId": "<id>", "contactName": "<value>", "createdDate": "<value>", "currency": "Egyptian Pound", "deliveryDate": "<value>", "discountPaymentDate": "<value>", "discountPaymentDate2": "<value>", "dueDate": "<value>", "files": ["<value 1>"], "journalCode": "<value>", "iban": "HR7000292780017496070", "isPaymentOrder": false, "ledgerName": "<value>", "lineItems": null, "notes": "<value>", "number": "<value>", "orderId": "<id>", "paidDate": "<value>", "paymentReference": "<value>", "paymentTermsId": "<id>", "status": "SUBMITTED", "taskId": "<id>", "totalGrossAmount": 3949.75, "updatedDate": "<value>", "vatId": "<id>"}, "errors": {}, "rawData": {}}
   updateBookingProposalAsync:
     speakeasy-default-update-booking-proposal-async:
       parameters:
@@ -10396,5 +10428,15 @@ examples:
       responses:
         "200":
           application/json: {"data": [], "errors": {}, "rawData": {}}
+  bookJournalEntry:
+    speakeasy-default-book-journal-entry:
+      parameters:
+        path:
+          journalEntryId: "<id>"
+      requestBody:
+        application/json: {}
+      responses:
+        "201":
+          application/json: {"data": {}, "errors": {}, "rawData": {}}
 examplesVersion: 1.0.2
-releaseNotes: "## Typescript SDK Changes:\n* `maesn.accounting.getPaymentMethods()`: **Added**\n* `maesn.accounting.patchCustomers()`: \n  *  `request.body.vatId` **Added**\n* `maesn.accounting.patchSupplier()`: \n  *  `request.body.vatId` **Added**\n* `maesn.accounting.getJournals()`: \n  *  `request.type` **Added**\n"
+releaseNotes: "## Typescript SDK Changes:\n* `maesn.accounting.bookJournalEntry()`: **Added**\n* `maesn.accounting.getCustomers()`:  `response.data[]` **Changed**\n* `maesn.accounting.createCustomer()`: \n  *  `request.body` **Changed**\n  *  `response.data` **Changed**\n* `maesn.accounting.getCustomer()`:  `response.data` **Changed**\n* `maesn.accounting.updateCustomer()`: \n  *  `request.body` **Changed**\n  *  `response.data` **Changed**\n* `maesn.accounting.patchCustomers()`:  `response.data` **Changed**\n* `maesn.accounting.getSuppliers()`:  `response.data[]` **Changed**\n* `maesn.accounting.createSupplier()`: \n  *  `request.body` **Changed**\n  *  `response.data` **Changed**\n* `maesn.accounting.getSupplier()`:  `response.data` **Changed**\n* `maesn.accounting.updateSupplier()`: \n  *  `request.body` **Changed**\n  *  `response.data` **Changed**\n* `maesn.accounting.patchSupplier()`:  `response.data` **Changed**\n* `maesn.accounting.createContacts()`:  `response.data.entries[]` **Changed**\n* `maesn.accounting.createContactsV1()`:  `response.data.entries[]` **Changed**\n* `maesn.accounting.createJournalEntryAttachments()`: \n  *  `request.journalCode` **Added**\n* `maesn.accounting.getProjects()`:  `response.data[].projectTasks` **Added**\n* `maesn.accounting.createProject()`:  `response.data.projectTasks` **Added**\n* `maesn.accounting.getProject()`:  `response.data.projectTasks` **Added**\n* `maesn.accounting.createBookingProposal()`: \n  *  `request.body.bookingProposal` **Changed**\n  *  `response.data.paymentReference` **Added**\n* `maesn.accounting.getBookingProposals()`:  `response.data[].paymentReference` **Added**\n* `maesn.accounting.updateBookingProposal()`: \n  *  `request.body.bookingProposal` **Changed**\n  *  `response.data.paymentReference` **Added**\n* `maesn.accounting.getBookingProposal()`:  `response.data.paymentReference` **Added**\n* `maesn.accounting.getGoodsReceipts()`:  `response.data[].lineItems[].itemNumber` **Added**\n* `maesn.accounting.getGoodsReceipt()`:  `response.data.lineItems[].itemNumber` **Added**\n* `maesn.accounting.getGoodsReceiptLineItems()`:  `response.data[].itemNumber` **Added**\n* `maesn.accounting.getGoodsReceiptLineItem()`:  `response.data.itemNumber` **Added**\n"

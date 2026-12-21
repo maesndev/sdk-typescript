@@ -41,6 +41,7 @@ export type CreateBookingProposalRequestDto = {
   number?: string | undefined;
   orderId?: string | undefined;
   paidDate?: string | undefined;
+  paymentReference?: string | undefined;
   paymentTermsId?: string | undefined;
   status?: string | undefined;
   totalGrossAmount?: number | undefined;
@@ -76,6 +77,7 @@ export type CreateBookingProposalRequestDto$Outbound = {
   number?: string | undefined;
   orderId?: string | undefined;
   paidDate?: string | undefined;
+  paymentReference?: string | undefined;
   paymentTermsId?: string | undefined;
   status?: string | undefined;
   totalGrossAmount?: number | undefined;
@@ -115,6 +117,7 @@ export const CreateBookingProposalRequestDto$outboundSchema: z.ZodMiniType<
     number: z.optional(z.string()),
     orderId: z.optional(z.string()),
     paidDate: z.optional(z.string()),
+    paymentReference: z.optional(z.string()),
     paymentTermsId: z.optional(z.string()),
     status: z.optional(z.string()),
     totalGrossAmount: z.optional(z.number()),
