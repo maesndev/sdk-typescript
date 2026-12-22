@@ -1,5 +1,7 @@
 # GetUserInfoResponse
 
+User info retrieved successfully
+
 ## Example Usage
 
 ```typescript

@@ -51,8 +51,8 @@ export function serverURLFromOptions(options: SDKOptions): URL | null {
 export const SDK_METADATA = {
   language: "typescript",
   openapiDocVersion: "1.0",
-  sdkVersion: "0.8.35",
+  sdkVersion: "0.8.36",
   genVersion: "2.973.8",
   userAgent:
-    "speakeasy-sdk/typescript 0.8.35 2.973.8 1.0 @maesn/typescript-sdk",
+    "speakeasy-sdk/typescript 0.8.36 2.973.8 1.0 @maesn/typescript-sdk",
 } as const;

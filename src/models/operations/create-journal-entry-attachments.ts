@@ -35,6 +35,10 @@ export type CreateJournalEntryAttachmentsRequest = {
    */
   journalCode?: string | undefined;
   /**
+   * Fiscal year ID
+   */
+  accountingPeriodId?: string | undefined;
+  /**
    * API key
    */
   apiKey?: string | undefined;
@@ -139,6 +143,7 @@ export type CreateJournalEntryAttachmentsRequest$Outbound = {
   journalEntryId: string;
   companyId?: string | undefined;
   journalCode?: string | undefined;
+  accountingPeriodId?: string | undefined;
   apiKey?: string | undefined;
   accountKey?: string | undefined;
   body: CreateJournalEntryAttachmentsRequestBody$Outbound;
@@ -153,6 +158,7 @@ export const CreateJournalEntryAttachmentsRequest$outboundSchema: z.ZodMiniType<
     journalEntryId: z.string(),
     companyId: z.optional(z.string()),
     journalCode: z.optional(z.string()),
+    accountingPeriodId: z.optional(z.string()),
     apiKey: z.optional(z.string()),
     accountKey: z.optional(z.string()),
     body: z.lazy(() => CreateJournalEntryAttachmentsRequestBody$outboundSchema),

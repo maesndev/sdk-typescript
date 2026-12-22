@@ -99,6 +99,7 @@ export * from "./document-types-response-dto.js";
 export * from "./email-address-v2.js";
 export * from "./email-address.js";
 export * from "./environment-response-dto.js";
+export * from "./exchange-rate-response-dto.js";
 export * from "./expense-line-item-request-dto-v2.js";
 export * from "./expense-line-item-response.js";
 export * from "./expense-line-item.js";
