@@ -2771,6 +2771,26 @@ const accountingGetPaymentMethods =
       ),
     )) as typeof import("../funcs/accounting-get-payment-methods.js").accountingGetPaymentMethods;
 
+let accountingGetExchangeRates$module:
+  | Promise<typeof import("../funcs/accounting-get-exchange-rates.js")>
+  | undefined;
+const accountingGetExchangeRates =
+  ((
+    ...args: Parameters<
+      typeof import("../funcs/accounting-get-exchange-rates.js").accountingGetExchangeRates
+    >
+  ) =>
+    new APIPromise(
+      (accountingGetExchangeRates$module ??= import(
+        "../funcs/accounting-get-exchange-rates.js"
+      ).catch((error: unknown) => {
+        accountingGetExchangeRates$module = undefined;
+        throw error;
+      })).then((module) =>
+        module.accountingGetExchangeRates(...args).$inspect()
+      ),
+    )) as typeof import("../funcs/accounting-get-exchange-rates.js").accountingGetExchangeRates;
+
 let accountingGetToleranceLimits$module:
   | Promise<typeof import("../funcs/accounting-get-tolerance-limits.js")>
   | undefined;
@@ -4381,6 +4401,17 @@ export class Accounting extends ClientSDK {
     options?: RequestOptions,
   ): Promise<operations.GetPaymentMethodsResponse> {
     return unwrapAsync(accountingGetPaymentMethods(
+      this,
+      request,
+      options,
+    ));
+  }
+
+  async getExchangeRates(
+    request?: operations.GetExchangeRatesRequest | undefined,
+    options?: RequestOptions,
+  ): Promise<operations.GetExchangeRatesResponse> {
+    return unwrapAsync(accountingGetExchangeRates(
       this,
       request,
       options,

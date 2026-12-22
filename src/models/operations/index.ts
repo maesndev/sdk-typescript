@@ -94,6 +94,7 @@ export * from "./get-document-permissions.js";
 export * from "./get-document-types.js";
 export * from "./get-end-user-list.js";
 export * from "./get-environments.js";
+export * from "./get-exchange-rates.js";
 export * from "./get-expense.js";
 export * from "./get-expenses.js";
 export * from "./get-fiscal-year.js";

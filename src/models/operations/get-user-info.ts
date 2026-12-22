@@ -42,6 +42,9 @@ export type GetUserInfoErrors = {};
 
 export type GetUserInfoRawData = {};
 
+/**
+ * User info retrieved successfully
+ */
 export type GetUserInfoResponse = {
   meta?: GetUserInfoMeta | null | undefined;
   data: models.UserInfoResponseDto;

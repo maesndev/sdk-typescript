@@ -280,6 +280,7 @@ run();
 * [getCurrencies](docs/sdks/accounting/README.md#getcurrencies)
 * [getReasonCodes](docs/sdks/accounting/README.md#getreasoncodes)
 * [getPaymentMethods](docs/sdks/accounting/README.md#getpaymentmethods)
+* [getExchangeRates](docs/sdks/accounting/README.md#getexchangerates)
 * [getToleranceLimits](docs/sdks/accounting/README.md#gettolerancelimits)
 
 ### [AccountingV2](docs/sdks/accountingv2/README.md)
@@ -425,6 +426,7 @@ To read more about standalone functions, check [FUNCTIONS.md](./FUNCTIONS.md).
 - [`accountingGetDocumentExtensions`](docs/sdks/accounting/README.md#getdocumentextensions)
 - [`accountingGetDocumentPermissions`](docs/sdks/accounting/README.md#getdocumentpermissions)
 - [`accountingGetDocumentTypes`](docs/sdks/accounting/README.md#getdocumenttypes)
+- [`accountingGetExchangeRates`](docs/sdks/accounting/README.md#getexchangerates)
 - [`accountingGetExpense`](docs/sdks/accounting/README.md#getexpense)
 - [`accountingGetExpenses`](docs/sdks/accounting/README.md#getexpenses)
 - [`accountingGetFiscalYear`](docs/sdks/accounting/README.md#getfiscalyear)

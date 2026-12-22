@@ -73,6 +73,7 @@ import { accountingGetDimensions } from "../funcs/accounting-get-dimensions.js";
 import { accountingGetDocumentExtensions } from "../funcs/accounting-get-document-extensions.js";
 import { accountingGetDocumentPermissions } from "../funcs/accounting-get-document-permissions.js";
 import { accountingGetDocumentTypes } from "../funcs/accounting-get-document-types.js";
+import { accountingGetExchangeRates } from "../funcs/accounting-get-exchange-rates.js";
 import { accountingGetExpense } from "../funcs/accounting-get-expense.js";
 import { accountingGetExpenses } from "../funcs/accounting-get-expenses.js";
 import { accountingGetFiscalYear } from "../funcs/accounting-get-fiscal-year.js";
@@ -1743,6 +1744,17 @@ export class Accounting extends ClientSDK {
     options?: RequestOptions,
   ): Promise<operations.GetPaymentMethodsResponse> {
     return unwrapAsync(accountingGetPaymentMethods(
+      this,
+      request,
+      options,
+    ));
+  }
+
+  async getExchangeRates(
+    request?: operations.GetExchangeRatesRequest | undefined,
+    options?: RequestOptions,
+  ): Promise<operations.GetExchangeRatesResponse> {
+    return unwrapAsync(accountingGetExchangeRates(
       this,
       request,
       options,

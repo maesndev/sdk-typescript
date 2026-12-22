@@ -3521,6 +3521,12 @@ paths:
           description: When true, returns the unprocessed response from the upstream target system
           schema:
             type: boolean
+        - name: accountingPeriodId
+          required: false
+          in: query
+          description: Fiscal year ID
+          schema:
+            type: string
         - name: X-API-KEY
           description: API key
           in: header
@@ -3827,6 +3833,12 @@ paths:
           required: false
           in: query
           description: Journal code
+          schema:
+            type: string
+        - name: accountingPeriodId
+          required: false
+          in: query
+          description: Fiscal year ID
           schema:
             type: string
         - name: X-API-KEY
@@ -9019,6 +9031,87 @@ paths:
         statusCodes:
           - 5XX
         retryConnectionErrors: true
+  /accounting/exchangeRates:
+    get:
+      operationId: getExchangeRates
+      parameters:
+        - name: page
+          required: false
+          in: query
+          schema:
+            type: number
+        - name: limit
+          required: false
+          in: query
+          schema:
+            enum:
+              - 5
+              - 10
+              - 20
+              - 50
+              - 100
+            type: integer
+        - name: lastModifiedAt
+          required: false
+          in: query
+          description: ISO 8601 timestamp; only records modified after this date are returned
+          schema:
+            type: string
+        - name: environmentName
+          required: false
+          in: query
+          description: Environment name (required for multi-environment systems such as Business Central)
+          schema:
+            type: string
+        - name: companyId
+          required: false
+          in: query
+          description: ID of the company (required for multi-company target systems)
+          schema:
+            type: string
+        - name: rawData
+          required: false
+          in: query
+          description: When true, returns the unprocessed response from the upstream target system
+          schema:
+            type: boolean
+        - name: X-API-KEY
+          description: API key
+          in: header
+          schema:
+            type: string
+          x-speakeasy-name-override: apiKey
+        - name: X-ACCOUNT-KEY
+          description: Account key
+          in: header
+          schema:
+            type: string
+          x-speakeasy-name-override: accountKey
+      responses:
+        "200":
+          description: List of exchange rates for the authenticated end user's connected target system
+          content:
+            application/json:
+              schema:
+                allOf:
+                  - $ref: '#/components/schemas/BaseResponseDto'
+                  - properties:
+                      data:
+                        type: array
+                        items:
+                          $ref: '#/components/schemas/ExchangeRateResponseDto'
+      tags:
+        - accounting
+      x-speakeasy-retries:
+        strategy: backoff
+        backoff:
+          initialInterval: 500
+          maxInterval: 60000
+          maxElapsedTime: 3600000
+          exponent: 1.5
+        statusCodes:
+          - 5XX
+        retryConnectionErrors: true
   /accounting/toleranceLimits:
     get:
       operationId: getToleranceLimits
@@ -9645,7 +9738,7 @@ paths:
           x-speakeasy-name-override: accountKey
       responses:
         "200":
-          description: ""
+          description: User info retrieved successfully
           content:
             application/json:
               schema:
@@ -21116,6 +21209,34 @@ components:
         - id
         - code
         - description
+        - updatedDate
+    ExchangeRateResponseDto:
+      type: object
+      properties:
+        id:
+          type: string
+          nullable: true
+        currencyFrom:
+          type: string
+          nullable: true
+        currencyTo:
+          type: string
+          nullable: true
+        rate:
+          type: number
+          nullable: true
+        validFrom:
+          type: string
+          nullable: true
+        updatedDate:
+          type: string
+          nullable: true
+      required:
+        - id
+        - currencyFrom
+        - currencyTo
+        - rate
+        - validFrom
         - updatedDate
     CurrencyResponseDto:
       type: object

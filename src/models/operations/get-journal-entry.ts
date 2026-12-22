@@ -37,6 +37,10 @@ export type GetJournalEntryRequest = {
    */
   rawData?: boolean | undefined;
   /**
+   * Fiscal year ID
+   */
+  accountingPeriodId?: string | undefined;
+  /**
    * API key
    */
   apiKey?: string | undefined;
@@ -81,6 +85,7 @@ export type GetJournalEntryRequest$Outbound = {
   journalCode?: string | undefined;
   version?: string | undefined;
   rawData?: boolean | undefined;
+  accountingPeriodId?: string | undefined;
   apiKey?: string | undefined;
   accountKey?: string | undefined;
 };
@@ -97,6 +102,7 @@ export const GetJournalEntryRequest$outboundSchema: z.ZodMiniType<
     journalCode: z.optional(z.string()),
     version: z.optional(z.string()),
     rawData: z.optional(z.boolean()),
+    accountingPeriodId: z.optional(z.string()),
     apiKey: z.optional(z.string()),
     accountKey: z.optional(z.string()),
   })

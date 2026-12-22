@@ -95,6 +95,7 @@ async function $do(
   const path = pathResult.value;
 
   const query = encodeFormQuery({
+    "accountingPeriodId": payload.accountingPeriodId,
     "companyId": payload.companyId,
     "environmentName": payload.environmentName,
     "journalCode": payload.journalCode,
