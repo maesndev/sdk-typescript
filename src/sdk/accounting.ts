@@ -137,6 +137,7 @@ import { accountingPatchJournalEntry } from "../funcs/accounting-patch-journal-e
 import { accountingPatchLineItem } from "../funcs/accounting-patch-line-item.js";
 import { accountingPatchOffer } from "../funcs/accounting-patch-offer.js";
 import { accountingPatchSupplier } from "../funcs/accounting-patch-supplier.js";
+import { accountingPostBookingProposal } from "../funcs/accounting-post-booking-proposal.js";
 import { accountingPostFileAsync } from "../funcs/accounting-post-file-async.js";
 import { accountingPostFile } from "../funcs/accounting-post-file.js";
 import { accountingPutContact } from "../funcs/accounting-put-contact.js";
@@ -1269,7 +1270,7 @@ export class Accounting extends ClientSDK {
   async createPassThroughRequest(
     request: operations.CreatePassThroughRequestRequest,
     options?: RequestOptions,
-  ): Promise<operations.CreatePassThroughRequestResponse> {
+  ): Promise<models.PassthroughResponseDto> {
     return unwrapAsync(accountingCreatePassThroughRequest(
       this,
       request,
@@ -1403,6 +1404,17 @@ export class Accounting extends ClientSDK {
     options?: RequestOptions,
   ): Promise<operations.CreateBookingProposalAttachmentResponse> {
     return unwrapAsync(accountingCreateBookingProposalAttachment(
+      this,
+      request,
+      options,
+    ));
+  }
+
+  async postBookingProposal(
+    request: operations.PostBookingProposalRequest,
+    options?: RequestOptions,
+  ): Promise<models.BaseResponseDto> {
+    return unwrapAsync(accountingPostBookingProposal(
       this,
       request,
       options,

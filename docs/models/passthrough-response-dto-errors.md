@@ -1,11 +1,11 @@
-# Data
+# PassthroughResponseDtoErrors
 
 ## Example Usage
 
 ```typescript
-import { Data } from "@maesn/typescript-sdk/models";
+import { PassthroughResponseDtoErrors } from "@maesn/typescript-sdk/models";
 
-let value: Data = {};
+let value: PassthroughResponseDtoErrors = {};
 ```
 
 ## Fields

@@ -21,6 +21,7 @@ import {
 import { MaesnError } from "../models/errors/maesn-error.js";
 import { ResponseValidationError } from "../models/errors/response-validation-error.js";
 import { SDKValidationError } from "../models/errors/sdk-validation-error.js";
+import * as models from "../models/index.js";
 import * as operations from "../models/operations/index.js";
 import { APICall, APIPromise } from "../types/async.js";
 import { Result } from "../types/fp.js";
@@ -31,7 +32,7 @@ export function accountingCreatePassThroughRequest(
   options?: RequestOptions,
 ): APIPromise<
   Result<
-    operations.CreatePassThroughRequestResponse,
+    models.PassthroughResponseDto,
     | MaesnError
     | ResponseValidationError
     | ConnectionError
@@ -56,7 +57,7 @@ async function $do(
 ): Promise<
   [
     Result<
-      operations.CreatePassThroughRequestResponse,
+      models.PassthroughResponseDto,
       | MaesnError
       | ResponseValidationError
       | ConnectionError
@@ -146,7 +147,7 @@ async function $do(
   const response = doResult.value;
 
   const [result] = await M.match<
-    operations.CreatePassThroughRequestResponse,
+    models.PassthroughResponseDto,
     | MaesnError
     | ResponseValidationError
     | ConnectionError
@@ -156,7 +157,7 @@ async function $do(
     | UnexpectedClientError
     | SDKValidationError
   >(
-    M.json(201, operations.CreatePassThroughRequestResponse$inboundSchema),
+    M.json(201, models.PassthroughResponseDto$inboundSchema),
     M.fail("4XX"),
     M.fail("5XX"),
   )(response, req);

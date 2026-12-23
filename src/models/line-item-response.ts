@@ -35,6 +35,7 @@ export type LineItemResponse = {
   discountAmount2: number | null;
   discountPercentage: number | null;
   discountPercentage2: number | null;
+  quantity: number | null;
   taxCode: string | null;
   taxRatePercentage: number | null;
   totalGrossAmount: number | null;
@@ -71,6 +72,7 @@ export const LineItemResponse$inboundSchema: z.ZodMiniType<
     discountAmount2: types.nullable(types.number()),
     discountPercentage: types.nullable(types.number()),
     discountPercentage2: types.nullable(types.number()),
+    quantity: types.nullable(types.number()),
     taxCode: types.nullable(types.string()),
     taxRatePercentage: types.nullable(types.number()),
     totalGrossAmount: types.nullable(types.number()),

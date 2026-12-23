@@ -1,15 +1,15 @@
-# Pagination
+# BaseResponseDtoPagination
 
 ## Example Usage
 
 ```typescript
-import { Pagination } from "@maesn/typescript-sdk/models";
+import { BaseResponseDtoPagination } from "@maesn/typescript-sdk/models";
 
-let value: Pagination = {
-  total: 2716.35,
-  perPage: 561.05,
-  currentPage: 5360.64,
-  totalPages: 648.83,
+let value: BaseResponseDtoPagination = {
+  total: 3831.88,
+  perPage: 6848.44,
+  currentPage: 9730.25,
+  totalPages: 6382.52,
 };
 ```
 

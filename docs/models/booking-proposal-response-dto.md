@@ -56,23 +56,25 @@ let value: BookingProposalResponseDto = {
       discountAmount2: 9779.96,
       discountPercentage: 1507.56,
       discountPercentage2: 3147.39,
+      quantity: 1252.12,
       taxCode: "<value>",
-      taxRatePercentage: 5440.63,
-      totalGrossAmount: 3316.85,
-      totalNetAmount: 3153.6,
-      type: "GOODS",
+      taxRatePercentage: 3316.85,
+      totalGrossAmount: 3153.6,
+      totalNetAmount: 286.17,
+      type: "SERVICES",
       updatedDate: "<value>",
     },
   ],
   notes: null,
   number: "<value>",
   orderId: "<id>",
+  orderNumber: "<value>",
   paidDate: "<value>",
   paymentReference: "<value>",
   paymentTermsId: "<id>",
-  status: "DISPUTED",
+  status: "OVERDUE",
   taskId: "<id>",
-  totalGrossAmount: 1279.61,
+  totalGrossAmount: 8499.03,
   updatedDate: "<value>",
   vatId: "<id>",
 };
@@ -109,6 +111,7 @@ let value: BookingProposalResponseDto = {
 | `notes`                                                                                                 | *string*                                                                                                | :heavy_check_mark:                                                                                      | N/A                                                                                                     |
 | `number`                                                                                                | *string*                                                                                                | :heavy_check_mark:                                                                                      | N/A                                                                                                     |
 | `orderId`                                                                                               | *string*                                                                                                | :heavy_check_mark:                                                                                      | N/A                                                                                                     |
+| `orderNumber`                                                                                           | *string*                                                                                                | :heavy_check_mark:                                                                                      | N/A                                                                                                     |
 | `paidDate`                                                                                              | *string*                                                                                                | :heavy_check_mark:                                                                                      | N/A                                                                                                     |
 | `paymentReference`                                                                                      | *string*                                                                                                | :heavy_check_mark:                                                                                      | N/A                                                                                                     |
 | `paymentTermsId`                                                                                        | *string*                                                                                                | :heavy_check_mark:                                                                                      | N/A                                                                                                     |

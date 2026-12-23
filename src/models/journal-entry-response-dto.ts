@@ -7,6 +7,10 @@ import { lazySchema as lazySchema$, safeParse } from "../lib/schemas.js";
 import { ClosedEnum } from "../types/enums.js";
 import { Result as SafeParseResult } from "../types/fp.js";
 import * as types from "../types/primitives.js";
+import {
+  CustomFieldDto,
+  CustomFieldDto$inboundSchema,
+} from "./custom-field-dto.js";
 import { SDKValidationError } from "./errors/sdk-validation-error.js";
 import {
   JournalLineItem,
@@ -229,6 +233,7 @@ export type JournalEntryResponseDto = {
   accountingReason: JournalEntryResponseDtoAccountingReason | null;
   additionalInformation?: string | null | undefined;
   advancePayment?: AdvancePayment | null | undefined;
+  customFields?: Array<CustomFieldDto> | null | undefined;
   createdDate: string | null;
   currency: JournalEntryResponseDtoCurrency | null;
   debitCreditIndicator?:
@@ -322,6 +327,7 @@ export const JournalEntryResponseDto$inboundSchema: z.ZodMiniType<
     advancePayment: z.optional(
       z.nullable(z.lazy(() => AdvancePayment$inboundSchema)),
     ),
+    customFields: z.optional(z.nullable(z.array(CustomFieldDto$inboundSchema))),
     createdDate: types.nullable(types.string()),
     currency: types.nullable(JournalEntryResponseDtoCurrency$inboundSchema),
     debitCreditIndicator: z.optional(

@@ -2158,6 +2158,26 @@ const accountingCreateBookingProposalAttachment =
       ),
     )) as typeof import("../funcs/accounting-create-booking-proposal-attachment.js").accountingCreateBookingProposalAttachment;
 
+let accountingPostBookingProposal$module:
+  | Promise<typeof import("../funcs/accounting-post-booking-proposal.js")>
+  | undefined;
+const accountingPostBookingProposal =
+  ((
+    ...args: Parameters<
+      typeof import("../funcs/accounting-post-booking-proposal.js").accountingPostBookingProposal
+    >
+  ) =>
+    new APIPromise(
+      (accountingPostBookingProposal$module ??= import(
+        "../funcs/accounting-post-booking-proposal.js"
+      ).catch((error: unknown) => {
+        accountingPostBookingProposal$module = undefined;
+        throw error;
+      })).then((module) =>
+        module.accountingPostBookingProposal(...args).$inspect()
+      ),
+    )) as typeof import("../funcs/accounting-post-booking-proposal.js").accountingPostBookingProposal;
+
 let accountingGetBookingProposalDocument$module:
   | Promise<
     typeof import("../funcs/accounting-get-booking-proposal-document.js")
@@ -3926,7 +3946,7 @@ export class Accounting extends ClientSDK {
   async createPassThroughRequest(
     request: operations.CreatePassThroughRequestRequest,
     options?: RequestOptions,
-  ): Promise<operations.CreatePassThroughRequestResponse> {
+  ): Promise<models.PassthroughResponseDto> {
     return unwrapAsync(accountingCreatePassThroughRequest(
       this,
       request,
@@ -4060,6 +4080,17 @@ export class Accounting extends ClientSDK {
     options?: RequestOptions,
   ): Promise<operations.CreateBookingProposalAttachmentResponse> {
     return unwrapAsync(accountingCreateBookingProposalAttachment(
+      this,
+      request,
+      options,
+    ));
+  }
+
+  async postBookingProposal(
+    request: operations.PostBookingProposalRequest,
+    options?: RequestOptions,
+  ): Promise<models.BaseResponseDto> {
+    return unwrapAsync(accountingPostBookingProposal(
       this,
       request,
       options,

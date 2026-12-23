@@ -15,6 +15,8 @@ export type PurchaseOrderLineItemResponseDto = {
   description: string | null;
   itemName: string | null;
   quantity: number | null;
+  quantityInvoiced: number | null;
+  quantityReceived: number | null;
   taxCode: string | null;
   taxRatePercentage: number | null;
   totalDiscountAmount: number | null;
@@ -41,6 +43,8 @@ export const PurchaseOrderLineItemResponseDto$inboundSchema: z.ZodMiniType<
     description: types.nullable(types.string()),
     itemName: types.nullable(types.string()),
     quantity: types.nullable(types.number()),
+    quantityInvoiced: types.nullable(types.number()),
+    quantityReceived: types.nullable(types.number()),
     taxCode: types.nullable(types.string()),
     taxRatePercentage: types.nullable(types.number()),
     totalDiscountAmount: types.nullable(types.number()),

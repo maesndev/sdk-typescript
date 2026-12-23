@@ -1,15 +1,15 @@
-# CreatePassThroughRequestPagination
+# PassthroughResponseDtoPagination
 
 ## Example Usage
 
 ```typescript
-import { CreatePassThroughRequestPagination } from "@maesn/typescript-sdk/models/operations";
+import { PassthroughResponseDtoPagination } from "@maesn/typescript-sdk/models";
 
-let value: CreatePassThroughRequestPagination = {
-  total: 6756.6,
-  perPage: 9614.41,
-  currentPage: 8651.42,
-  totalPages: 9704.89,
+let value: PassthroughResponseDtoPagination = {
+  total: 6200.41,
+  perPage: 1367.8,
+  currentPage: 3039.78,
+  totalPages: 1511.41,
 };
 ```
 

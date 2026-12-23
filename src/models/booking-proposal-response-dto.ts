@@ -75,6 +75,7 @@ export type BookingProposalResponseDto = {
   notes: string | null;
   number: string | null;
   orderId: string | null;
+  orderNumber: string | null;
   paidDate: string | null;
   paymentReference: string | null;
   paymentTermsId: string | null;
@@ -132,6 +133,7 @@ export const BookingProposalResponseDto$inboundSchema: z.ZodMiniType<
     notes: types.nullable(types.string()),
     number: types.nullable(types.string()),
     orderId: types.nullable(types.string()),
+    orderNumber: types.nullable(types.string()),
     paidDate: types.nullable(types.string()),
     paymentReference: types.nullable(types.string()),
     paymentTermsId: types.nullable(types.string()),
