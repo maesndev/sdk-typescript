@@ -32,6 +32,7 @@ export type LineItemRequest = {
   discountAmount2?: number | undefined;
   discountPercentage?: number | undefined;
   discountPercentage2?: number | undefined;
+  quantity?: number | undefined;
   taxCode?: string | undefined;
   taxRatePercentage?: number | undefined;
   totalGrossAmount?: number | undefined;
@@ -60,6 +61,7 @@ export type LineItemRequest$Outbound = {
   discountAmount2?: number | undefined;
   discountPercentage?: number | undefined;
   discountPercentage2?: number | undefined;
+  quantity?: number | undefined;
   taxCode?: string | undefined;
   taxRatePercentage?: number | undefined;
   totalGrossAmount?: number | undefined;
@@ -87,6 +89,7 @@ export const LineItemRequest$outboundSchema: z.ZodMiniType<
     discountAmount2: z.optional(z.number()),
     discountPercentage: z.optional(z.number()),
     discountPercentage2: z.optional(z.number()),
+    quantity: z.optional(z.number()),
     taxCode: z.optional(z.string()),
     taxRatePercentage: z.optional(z.number()),
     totalGrossAmount: z.optional(z.number()),

@@ -10,7 +10,7 @@ let value: WebhookResponseDto = {
   createdDate: "<value>",
   expiresDate: "<value>",
   updatedDate: "<value>",
-  callbackUrl: "https://inexperienced-rosemary.com",
+  callbackUrl: null,
 };
 ```
 

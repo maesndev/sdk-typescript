@@ -32,6 +32,10 @@ export type GetGoodsReceiptsRequest = {
    */
   lastModifiedAt?: string | undefined;
   /**
+   * Number of a purchase order; only goods receipts of this purchase order are returned. Only supported for Business Central
+   */
+  purchaseOrderNumber?: string | undefined;
+  /**
    * Environment name (required for multi-environment systems such as Business Central)
    */
   environmentName?: string | undefined;
@@ -90,6 +94,7 @@ export type GetGoodsReceiptsRequest$Outbound = {
   page?: number | undefined;
   limit?: number | undefined;
   lastModifiedAt?: string | undefined;
+  purchaseOrderNumber?: string | undefined;
   environmentName?: string | undefined;
   companyId?: string | undefined;
   rawData?: boolean | undefined;
@@ -106,6 +111,7 @@ export const GetGoodsReceiptsRequest$outboundSchema: z.ZodMiniType<
     page: z.optional(z.number()),
     limit: z.optional(GetGoodsReceiptsLimit$outboundSchema),
     lastModifiedAt: z.optional(z.string()),
+    purchaseOrderNumber: z.optional(z.string()),
     environmentName: z.optional(z.string()),
     companyId: z.optional(z.string()),
     rawData: z.optional(z.boolean()),
