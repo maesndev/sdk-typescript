@@ -17,12 +17,13 @@ let value: GetGoodsReceiptLineItemResponse = {
     itemNumber: null,
     projectId: "<id>",
     purchaseOrderId: null,
-    quantityOrdered: 1638.32,
-    quantityReceived: 3976.35,
+    purchaseOrderNumber: "<value>",
+    quantityOrdered: 9177.66,
+    quantityReceived: 9575.18,
     updatedDate: "<value>",
   },
-  errors: {},
-  rawData: null,
+  errors: null,
+  rawData: {},
 };
 ```
 

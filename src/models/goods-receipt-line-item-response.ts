@@ -17,6 +17,7 @@ export type GoodsReceiptLineItemResponse = {
   itemNumber: string | null;
   projectId: string | null;
   purchaseOrderId: string | null;
+  purchaseOrderNumber: string | null;
   quantityOrdered: number | null;
   quantityReceived: number | null;
   updatedDate: string | null;
@@ -36,6 +37,7 @@ export const GoodsReceiptLineItemResponse$inboundSchema: z.ZodMiniType<
     itemNumber: types.nullable(types.string()),
     projectId: types.nullable(types.string()),
     purchaseOrderId: types.nullable(types.string()),
+    purchaseOrderNumber: types.nullable(types.string()),
     quantityOrdered: types.nullable(types.number()),
     quantityReceived: types.nullable(types.number()),
     updatedDate: types.nullable(types.string()),

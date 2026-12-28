@@ -167,6 +167,7 @@ export * from "./patch-journal-entry.js";
 export * from "./patch-line-item.js";
 export * from "./patch-offer.js";
 export * from "./patch-supplier.js";
+export * from "./post-booking-proposal.js";
 export * from "./post-file-async.js";
 export * from "./post-file.js";
 export * from "./put-contact-v2.js";

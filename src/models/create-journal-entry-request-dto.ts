@@ -15,6 +15,11 @@ import {
   CreateJournalLineItem$Outbound,
   CreateJournalLineItem$outboundSchema,
 } from "./create-journal-line-item.js";
+import {
+  CustomFieldDto,
+  CustomFieldDto$Outbound,
+  CustomFieldDto$outboundSchema,
+} from "./custom-field-dto.js";
 
 export const CreateJournalEntryRequestDtoAccountingReason = {
   Commercial: "COMMERCIAL",
@@ -213,6 +218,7 @@ export type CreateJournalEntryRequestDto = {
   accountingReason?: CreateJournalEntryRequestDtoAccountingReason | undefined;
   additionalInformation?: string | undefined;
   advancePayment?: AdvancePaymentInput | undefined;
+  customFields?: Array<CustomFieldDto> | undefined;
   currency?: CreateJournalEntryRequestDtoCurrency | undefined;
   debitCreditIndicator?:
     | CreateJournalEntryRequestDtoDebitCreditIndicator
@@ -269,6 +275,7 @@ export type CreateJournalEntryRequestDto$Outbound = {
   accountingReason?: string | undefined;
   additionalInformation?: string | undefined;
   advancePayment?: AdvancePaymentInput$Outbound | undefined;
+  customFields?: Array<CustomFieldDto$Outbound> | undefined;
   currency?: string | undefined;
   debitCreditIndicator?: string | undefined;
   deliveryDate?: string | undefined;
@@ -301,6 +308,7 @@ export const CreateJournalEntryRequestDto$outboundSchema: z.ZodMiniType<
     ),
     additionalInformation: z.optional(z.string()),
     advancePayment: z.optional(AdvancePaymentInput$outboundSchema),
+    customFields: z.optional(z.array(CustomFieldDto$outboundSchema)),
     currency: z.optional(CreateJournalEntryRequestDtoCurrency$outboundSchema),
     debitCreditIndicator: z.optional(
       CreateJournalEntryRequestDtoDebitCreditIndicator$outboundSchema,

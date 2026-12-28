@@ -3,10 +3,7 @@
  */
 
 import * as z from "zod/v4-mini";
-import { lazySchema as lazySchema$, safeParse } from "../../lib/schemas.js";
-import { Result as SafeParseResult } from "../../types/fp.js";
-import * as types from "../../types/primitives.js";
-import { SDKValidationError } from "../errors/sdk-validation-error.js";
+import { lazySchema as lazySchema$ } from "../../lib/schemas.js";
 import * as models from "../index.js";
 
 export type CreatePassThroughRequestGlobals = {
@@ -32,35 +29,6 @@ export type CreatePassThroughRequestRequest = {
    */
   accountKey?: string | undefined;
   body: models.CreatePassThroughRequestDto;
-};
-
-export type CreatePassThroughRequestPagination = {
-  total: number;
-  perPage: number;
-  currentPage: number;
-  totalPages: number;
-};
-
-export type CreatePassThroughRequestMeta = {
-  warnings?: Array<string> | null | undefined;
-  pagination?: CreatePassThroughRequestPagination | null | undefined;
-  partialErrors?: Array<models.PartialError> | null | undefined;
-};
-
-export type CreatePassThroughRequestData = {};
-
-export type CreatePassThroughRequestErrors = {};
-
-export type CreatePassThroughRequestRawData = {};
-
-/**
- * Pass-through request forwarded to the upstream target system successfully
- */
-export type CreatePassThroughRequestResponse = {
-  meta?: CreatePassThroughRequestMeta | null | undefined;
-  data: CreatePassThroughRequestData;
-  errors: CreatePassThroughRequestErrors | null;
-  rawData: CreatePassThroughRequestRawData | null;
 };
 
 /** @internal */
@@ -93,134 +61,5 @@ export function createPassThroughRequestRequestToJSON(
     CreatePassThroughRequestRequest$outboundSchema.parse(
       createPassThroughRequestRequest,
     ),
-  );
-}
-
-/** @internal */
-export const CreatePassThroughRequestPagination$inboundSchema: z.ZodMiniType<
-  CreatePassThroughRequestPagination,
-  unknown
-> = /* @__PURE__ */ lazySchema$(() =>
-  z.object({
-    total: types.number(),
-    perPage: types.number(),
-    currentPage: types.number(),
-    totalPages: types.number(),
-  })
-);
-
-export function createPassThroughRequestPaginationFromJSON(
-  jsonString: string,
-): SafeParseResult<CreatePassThroughRequestPagination, SDKValidationError> {
-  return safeParse(
-    jsonString,
-    (x) =>
-      CreatePassThroughRequestPagination$inboundSchema.parse(JSON.parse(x)),
-    `Failed to parse 'CreatePassThroughRequestPagination' from JSON`,
-  );
-}
-
-/** @internal */
-export const CreatePassThroughRequestMeta$inboundSchema: z.ZodMiniType<
-  CreatePassThroughRequestMeta,
-  unknown
-> = /* @__PURE__ */ lazySchema$(() =>
-  z.object({
-    warnings: z.optional(z.nullable(z.array(types.string()))),
-    pagination: z.optional(
-      z.nullable(
-        z.lazy(() => CreatePassThroughRequestPagination$inboundSchema),
-      ),
-    ),
-    partialErrors: z.optional(
-      z.nullable(z.array(models.PartialError$inboundSchema)),
-    ),
-  })
-);
-
-export function createPassThroughRequestMetaFromJSON(
-  jsonString: string,
-): SafeParseResult<CreatePassThroughRequestMeta, SDKValidationError> {
-  return safeParse(
-    jsonString,
-    (x) => CreatePassThroughRequestMeta$inboundSchema.parse(JSON.parse(x)),
-    `Failed to parse 'CreatePassThroughRequestMeta' from JSON`,
-  );
-}
-
-/** @internal */
-export const CreatePassThroughRequestData$inboundSchema: z.ZodMiniType<
-  CreatePassThroughRequestData,
-  unknown
-> = /* @__PURE__ */ lazySchema$(() => z.object({}));
-
-export function createPassThroughRequestDataFromJSON(
-  jsonString: string,
-): SafeParseResult<CreatePassThroughRequestData, SDKValidationError> {
-  return safeParse(
-    jsonString,
-    (x) => CreatePassThroughRequestData$inboundSchema.parse(JSON.parse(x)),
-    `Failed to parse 'CreatePassThroughRequestData' from JSON`,
-  );
-}
-
-/** @internal */
-export const CreatePassThroughRequestErrors$inboundSchema: z.ZodMiniType<
-  CreatePassThroughRequestErrors,
-  unknown
-> = /* @__PURE__ */ lazySchema$(() => z.object({}));
-
-export function createPassThroughRequestErrorsFromJSON(
-  jsonString: string,
-): SafeParseResult<CreatePassThroughRequestErrors, SDKValidationError> {
-  return safeParse(
-    jsonString,
-    (x) => CreatePassThroughRequestErrors$inboundSchema.parse(JSON.parse(x)),
-    `Failed to parse 'CreatePassThroughRequestErrors' from JSON`,
-  );
-}
-
-/** @internal */
-export const CreatePassThroughRequestRawData$inboundSchema: z.ZodMiniType<
-  CreatePassThroughRequestRawData,
-  unknown
-> = /* @__PURE__ */ lazySchema$(() => z.object({}));
-
-export function createPassThroughRequestRawDataFromJSON(
-  jsonString: string,
-): SafeParseResult<CreatePassThroughRequestRawData, SDKValidationError> {
-  return safeParse(
-    jsonString,
-    (x) => CreatePassThroughRequestRawData$inboundSchema.parse(JSON.parse(x)),
-    `Failed to parse 'CreatePassThroughRequestRawData' from JSON`,
-  );
-}
-
-/** @internal */
-export const CreatePassThroughRequestResponse$inboundSchema: z.ZodMiniType<
-  CreatePassThroughRequestResponse,
-  unknown
-> = /* @__PURE__ */ lazySchema$(() =>
-  z.object({
-    meta: z.optional(
-      z.nullable(z.lazy(() => CreatePassThroughRequestMeta$inboundSchema)),
-    ),
-    data: z.lazy(() => CreatePassThroughRequestData$inboundSchema),
-    errors: types.nullable(
-      z.lazy(() => CreatePassThroughRequestErrors$inboundSchema),
-    ),
-    rawData: types.nullable(
-      z.lazy(() => CreatePassThroughRequestRawData$inboundSchema),
-    ),
-  })
-);
-
-export function createPassThroughRequestResponseFromJSON(
-  jsonString: string,
-): SafeParseResult<CreatePassThroughRequestResponse, SDKValidationError> {
-  return safeParse(
-    jsonString,
-    (x) => CreatePassThroughRequestResponse$inboundSchema.parse(JSON.parse(x)),
-    `Failed to parse 'CreatePassThroughRequestResponse' from JSON`,
   );
 }

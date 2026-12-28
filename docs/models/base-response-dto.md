@@ -14,9 +14,9 @@ let value: BaseResponseDto = {
 
 ## Fields
 
-| Field                                   | Type                                    | Required                                | Description                             |
-| --------------------------------------- | --------------------------------------- | --------------------------------------- | --------------------------------------- |
-| `meta`                                  | [models.Meta](../models/meta.md)        | :heavy_minus_sign:                      | N/A                                     |
-| `data`                                  | [models.Data](../models/data.md)        | :heavy_check_mark:                      | N/A                                     |
-| `errors`                                | [models.Errors](../models/errors.md)    | :heavy_check_mark:                      | N/A                                     |
-| `rawData`                               | [models.RawData](../models/raw-data.md) | :heavy_check_mark:                      | N/A                                     |
+| Field                                                                    | Type                                                                     | Required                                                                 | Description                                                              |
+| ------------------------------------------------------------------------ | ------------------------------------------------------------------------ | ------------------------------------------------------------------------ | ------------------------------------------------------------------------ |
+| `meta`                                                                   | [models.BaseResponseDtoMeta](../models/base-response-dto-meta.md)        | :heavy_minus_sign:                                                       | N/A                                                                      |
+| `data`                                                                   | [models.BaseResponseDtoData](../models/base-response-dto-data.md)        | :heavy_check_mark:                                                       | N/A                                                                      |
+| `errors`                                                                 | [models.BaseResponseDtoErrors](../models/base-response-dto-errors.md)    | :heavy_check_mark:                                                       | N/A                                                                      |
+| `rawData`                                                                | [models.BaseResponseDtoRawData](../models/base-response-dto-raw-data.md) | :heavy_check_mark:                                                       | N/A                                                                      |

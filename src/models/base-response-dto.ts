@@ -9,116 +9,124 @@ import * as types from "../types/primitives.js";
 import { SDKValidationError } from "./errors/sdk-validation-error.js";
 import { PartialError, PartialError$inboundSchema } from "./partial-error.js";
 
-export type Pagination = {
+export type BaseResponseDtoPagination = {
   total: number;
   perPage: number;
   currentPage: number;
   totalPages: number;
 };
 
-export type Meta = {
+export type BaseResponseDtoMeta = {
   warnings?: Array<string> | null | undefined;
-  pagination?: Pagination | null | undefined;
+  pagination?: BaseResponseDtoPagination | null | undefined;
   partialErrors?: Array<PartialError> | null | undefined;
 };
 
-export type Data = {};
+export type BaseResponseDtoData = {};
 
-export type Errors = {};
+export type BaseResponseDtoErrors = {};
 
-export type RawData = {};
+export type BaseResponseDtoRawData = {};
 
 export type BaseResponseDto = {
-  meta?: Meta | null | undefined;
-  data: Data;
-  errors: Errors | null;
-  rawData: RawData | null;
+  meta?: BaseResponseDtoMeta | null | undefined;
+  data: BaseResponseDtoData;
+  errors: BaseResponseDtoErrors | null;
+  rawData: BaseResponseDtoRawData | null;
 };
 
 /** @internal */
-export const Pagination$inboundSchema: z.ZodMiniType<Pagination, unknown> =
-  /* @__PURE__ */ lazySchema$(() =>
-    z.object({
-      total: types.number(),
-      perPage: types.number(),
-      currentPage: types.number(),
-      totalPages: types.number(),
-    })
-  );
+export const BaseResponseDtoPagination$inboundSchema: z.ZodMiniType<
+  BaseResponseDtoPagination,
+  unknown
+> = /* @__PURE__ */ lazySchema$(() =>
+  z.object({
+    total: types.number(),
+    perPage: types.number(),
+    currentPage: types.number(),
+    totalPages: types.number(),
+  })
+);
 
-export function paginationFromJSON(
+export function baseResponseDtoPaginationFromJSON(
   jsonString: string,
-): SafeParseResult<Pagination, SDKValidationError> {
+): SafeParseResult<BaseResponseDtoPagination, SDKValidationError> {
   return safeParse(
     jsonString,
-    (x) => Pagination$inboundSchema.parse(JSON.parse(x)),
-    `Failed to parse 'Pagination' from JSON`,
+    (x) => BaseResponseDtoPagination$inboundSchema.parse(JSON.parse(x)),
+    `Failed to parse 'BaseResponseDtoPagination' from JSON`,
   );
 }
 
 /** @internal */
-export const Meta$inboundSchema: z.ZodMiniType<Meta, unknown> =
-  /* @__PURE__ */ lazySchema$(() =>
-    z.object({
-      warnings: z.optional(z.nullable(z.array(types.string()))),
-      pagination: z.optional(
-        z.nullable(z.lazy(() => Pagination$inboundSchema)),
-      ),
-      partialErrors: z.optional(
-        z.nullable(z.array(PartialError$inboundSchema)),
-      ),
-    })
-  );
+export const BaseResponseDtoMeta$inboundSchema: z.ZodMiniType<
+  BaseResponseDtoMeta,
+  unknown
+> = /* @__PURE__ */ lazySchema$(() =>
+  z.object({
+    warnings: z.optional(z.nullable(z.array(types.string()))),
+    pagination: z.optional(
+      z.nullable(z.lazy(() => BaseResponseDtoPagination$inboundSchema)),
+    ),
+    partialErrors: z.optional(z.nullable(z.array(PartialError$inboundSchema))),
+  })
+);
 
-export function metaFromJSON(
+export function baseResponseDtoMetaFromJSON(
   jsonString: string,
-): SafeParseResult<Meta, SDKValidationError> {
+): SafeParseResult<BaseResponseDtoMeta, SDKValidationError> {
   return safeParse(
     jsonString,
-    (x) => Meta$inboundSchema.parse(JSON.parse(x)),
-    `Failed to parse 'Meta' from JSON`,
-  );
-}
-
-/** @internal */
-export const Data$inboundSchema: z.ZodMiniType<Data, unknown> =
-  /* @__PURE__ */ lazySchema$(() => z.object({}));
-
-export function dataFromJSON(
-  jsonString: string,
-): SafeParseResult<Data, SDKValidationError> {
-  return safeParse(
-    jsonString,
-    (x) => Data$inboundSchema.parse(JSON.parse(x)),
-    `Failed to parse 'Data' from JSON`,
+    (x) => BaseResponseDtoMeta$inboundSchema.parse(JSON.parse(x)),
+    `Failed to parse 'BaseResponseDtoMeta' from JSON`,
   );
 }
 
 /** @internal */
-export const Errors$inboundSchema: z.ZodMiniType<Errors, unknown> =
-  /* @__PURE__ */ lazySchema$(() => z.object({}));
+export const BaseResponseDtoData$inboundSchema: z.ZodMiniType<
+  BaseResponseDtoData,
+  unknown
+> = /* @__PURE__ */ lazySchema$(() => z.object({}));
 
-export function errorsFromJSON(
+export function baseResponseDtoDataFromJSON(
   jsonString: string,
-): SafeParseResult<Errors, SDKValidationError> {
+): SafeParseResult<BaseResponseDtoData, SDKValidationError> {
   return safeParse(
     jsonString,
-    (x) => Errors$inboundSchema.parse(JSON.parse(x)),
-    `Failed to parse 'Errors' from JSON`,
+    (x) => BaseResponseDtoData$inboundSchema.parse(JSON.parse(x)),
+    `Failed to parse 'BaseResponseDtoData' from JSON`,
   );
 }
 
 /** @internal */
-export const RawData$inboundSchema: z.ZodMiniType<RawData, unknown> =
-  /* @__PURE__ */ lazySchema$(() => z.object({}));
+export const BaseResponseDtoErrors$inboundSchema: z.ZodMiniType<
+  BaseResponseDtoErrors,
+  unknown
+> = /* @__PURE__ */ lazySchema$(() => z.object({}));
 
-export function rawDataFromJSON(
+export function baseResponseDtoErrorsFromJSON(
   jsonString: string,
-): SafeParseResult<RawData, SDKValidationError> {
+): SafeParseResult<BaseResponseDtoErrors, SDKValidationError> {
   return safeParse(
     jsonString,
-    (x) => RawData$inboundSchema.parse(JSON.parse(x)),
-    `Failed to parse 'RawData' from JSON`,
+    (x) => BaseResponseDtoErrors$inboundSchema.parse(JSON.parse(x)),
+    `Failed to parse 'BaseResponseDtoErrors' from JSON`,
+  );
+}
+
+/** @internal */
+export const BaseResponseDtoRawData$inboundSchema: z.ZodMiniType<
+  BaseResponseDtoRawData,
+  unknown
+> = /* @__PURE__ */ lazySchema$(() => z.object({}));
+
+export function baseResponseDtoRawDataFromJSON(
+  jsonString: string,
+): SafeParseResult<BaseResponseDtoRawData, SDKValidationError> {
+  return safeParse(
+    jsonString,
+    (x) => BaseResponseDtoRawData$inboundSchema.parse(JSON.parse(x)),
+    `Failed to parse 'BaseResponseDtoRawData' from JSON`,
   );
 }
 
@@ -128,10 +136,12 @@ export const BaseResponseDto$inboundSchema: z.ZodMiniType<
   unknown
 > = /* @__PURE__ */ lazySchema$(() =>
   z.object({
-    meta: z.optional(z.nullable(z.lazy(() => Meta$inboundSchema))),
-    data: z.lazy(() => Data$inboundSchema),
-    errors: types.nullable(z.lazy(() => Errors$inboundSchema)),
-    rawData: types.nullable(z.lazy(() => RawData$inboundSchema)),
+    meta: z.optional(
+      z.nullable(z.lazy(() => BaseResponseDtoMeta$inboundSchema)),
+    ),
+    data: z.lazy(() => BaseResponseDtoData$inboundSchema),
+    errors: types.nullable(z.lazy(() => BaseResponseDtoErrors$inboundSchema)),
+    rawData: types.nullable(z.lazy(() => BaseResponseDtoRawData$inboundSchema)),
   })
 );
 

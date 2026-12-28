@@ -6079,15 +6079,11 @@ paths:
               $ref: '#/components/schemas/CreatePassThroughRequestDto'
       responses:
         "201":
-          description: Pass-through request forwarded to the upstream target system successfully
+          description: Pass-through request forwarded to the downstream target system successfully
           content:
             application/json:
               schema:
-                allOf:
-                  - $ref: '#/components/schemas/BaseResponseDto'
-                  - properties:
-                      data:
-                        type: object
+                $ref: '#/components/schemas/PassthroughResponseDto'
       tags:
         - accounting
   /accounting/bills:
@@ -6586,7 +6582,7 @@ paths:
         - name: bookingType
           required: false
           in: query
-          description: Filter booking proposals by booking type
+          description: Filter booking proposals by booking type. Required for Business Central, where only BILL, INVOICE, BILL_CREDIT_NOTE and INVOICE_CREDIT_NOTE are supported
           schema:
             enum:
               - INVOICE
@@ -6640,6 +6636,12 @@ paths:
             enum:
               - ASC
               - DESC
+            type: string
+        - name: orderNumber
+          required: false
+          in: query
+          description: Number of an order; only booking proposals that belong to this order are returned. Only supported for Business Central with the booking types BILL and INVOICE
+          schema:
             type: string
         - name: X-API-KEY
           description: API key
@@ -6752,6 +6754,22 @@ paths:
           required: true
           in: path
           schema:
+            type: string
+        - name: bookingType
+          required: false
+          in: query
+          description: Type of the booking proposal. Required for Business Central, where only BILL, INVOICE, BILL_CREDIT_NOTE and INVOICE_CREDIT_NOTE are supported
+          schema:
+            enum:
+              - INVOICE
+              - BILL
+              - CREDIT_NOTE
+              - CREDIT_CARD
+              - EXPENSE
+              - INVOICE_CREDIT_NOTE
+              - BILL_CREDIT_NOTE
+              - DOWN_PAYMENT
+              - OTHER
             type: string
         - name: environmentName
           required: false
@@ -6930,6 +6948,59 @@ paths:
                   - properties:
                       data:
                         $ref: '#/components/schemas/DocumentResponseDto'
+      tags:
+        - accounting
+  /accounting/bookingProposals/{bookingProposalId}/post:
+    post:
+      operationId: postBookingProposal
+      parameters:
+        - name: bookingProposalId
+          required: true
+          in: path
+          schema:
+            type: string
+        - name: bookingType
+          required: false
+          in: query
+          description: Booking type of the booking proposal
+          schema:
+            enum:
+              - BILL
+              - INVOICE
+              - BILL_CREDIT_NOTE
+              - INVOICE_CREDIT_NOTE
+            type: string
+        - name: companyId
+          required: false
+          in: query
+          description: ID of the company (required for multi-company target systems)
+          schema:
+            type: string
+        - name: environmentName
+          required: false
+          in: query
+          description: Environment name (required for multi-environment systems such as Business Central)
+          schema:
+            type: string
+        - name: X-API-KEY
+          description: API key
+          in: header
+          schema:
+            type: string
+          x-speakeasy-name-override: apiKey
+        - name: X-ACCOUNT-KEY
+          description: Account key
+          in: header
+          schema:
+            type: string
+          x-speakeasy-name-override: accountKey
+      responses:
+        "201":
+          description: Booking proposal posted successfully
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/BaseResponseDto'
       tags:
         - accounting
   /accounting/bookingProposals/{bookingProposalId}/document:
@@ -7697,6 +7768,12 @@ paths:
           required: false
           in: query
           description: ISO 8601 timestamp; only records modified after this date are returned
+          schema:
+            type: string
+        - name: purchaseOrderNumber
+          required: false
+          in: query
+          description: Number of a purchase order; only goods receipts of this purchase order are returned. Only supported for Business Central
           schema:
             type: string
         - name: environmentName
@@ -13309,6 +13386,15 @@ components:
       required:
         - orderNumber
         - type
+    CustomFieldDto:
+      type: object
+      properties:
+        type:
+          type: string
+        key:
+          type: string
+        value:
+          type: string
     Dimension:
       type: object
       properties:
@@ -13628,6 +13714,11 @@ components:
           nullable: true
           allOf:
             - $ref: '#/components/schemas/AdvancePayment'
+        customFields:
+          nullable: true
+          type: array
+          items:
+            $ref: '#/components/schemas/CustomFieldDto'
         createdDate:
           type: string
           nullable: true
@@ -14137,6 +14228,10 @@ components:
           type: string
         advancePayment:
           $ref: '#/components/schemas/AdvancePaymentInput'
+        customFields:
+          type: array
+          items:
+            $ref: '#/components/schemas/CustomFieldDto'
         currency:
           type: string
           enum:
@@ -17312,6 +17407,8 @@ components:
           type: number
         discountPercentage2:
           type: number
+        quantity:
+          type: number
         taxCode:
           type: string
         taxRatePercentage:
@@ -17473,6 +17570,9 @@ components:
         discountPercentage2:
           type: number
           nullable: true
+        quantity:
+          type: number
+          nullable: true
         taxCode:
           type: string
           nullable: true
@@ -17510,6 +17610,7 @@ components:
         - discountAmount2
         - discountPercentage
         - discountPercentage2
+        - quantity
         - taxCode
         - taxRatePercentage
         - totalGrossAmount
@@ -17616,6 +17717,9 @@ components:
         orderId:
           type: string
           nullable: true
+        orderNumber:
+          type: string
+          nullable: true
         paidDate:
           type: string
           nullable: true
@@ -17678,6 +17782,7 @@ components:
         - notes
         - number
         - orderId
+        - orderNumber
         - paidDate
         - paymentReference
         - paymentTermsId
@@ -19481,6 +19586,12 @@ components:
         quantity:
           type: number
           nullable: true
+        quantityInvoiced:
+          type: number
+          nullable: true
+        quantityReceived:
+          type: number
+          nullable: true
         taxCode:
           type: string
           nullable: true
@@ -19524,6 +19635,8 @@ components:
         - description
         - itemName
         - quantity
+        - quantityInvoiced
+        - quantityReceived
         - taxCode
         - taxRatePercentage
         - totalDiscountAmount
@@ -20354,6 +20467,9 @@ components:
         purchaseOrderId:
           type: string
           nullable: true
+        purchaseOrderNumber:
+          type: string
+          nullable: true
         quantityOrdered:
           type: number
           nullable: true
@@ -20372,6 +20488,7 @@ components:
         - itemNumber
         - projectId
         - purchaseOrderId
+        - purchaseOrderNumber
         - quantityOrdered
         - quantityReceived
         - updatedDate
@@ -22878,6 +22995,29 @@ components:
       required:
         - eventType
         - callbackUrl
+    PassthroughResponseDto:
+      type: object
+      properties:
+        meta:
+          nullable: true
+          allOf:
+            - $ref: '#/components/schemas/MetaResponse'
+        data:
+          type: object
+        errors:
+          type: object
+          nullable: true
+        rawData:
+          type: object
+          nullable: true
+        downstreamStatusCode:
+          type: number
+          description: HTTP status code returned by the downstream target system
+          example: 200
+      required:
+        - data
+        - errors
+        - rawData
     BillDimensionRequestDto:
       type: object
       properties:
@@ -23472,6 +23612,9 @@ components:
         status:
           type: string
           nullable: true
+        type:
+          type: string
+          nullable: true
         updatedDate:
           type: string
           nullable: true
@@ -23483,6 +23626,7 @@ components:
         - dimension
         - name
         - status
+        - type
         - updatedDate
     ContactAddressV2:
       type: object
@@ -24199,12 +24343,16 @@ components:
           type: string
         createdDate:
           type: string
+          nullable: true
         expiresDate:
           type: string
+          nullable: true
         updatedDate:
           type: string
+          nullable: true
         callbackUrl:
           type: string
+          nullable: true
         secret:
           type: string
       required:

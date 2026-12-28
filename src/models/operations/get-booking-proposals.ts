@@ -27,7 +27,7 @@ export type GetBookingProposalsLimit = ClosedEnum<
 >;
 
 /**
- * Filter booking proposals by booking type
+ * Filter booking proposals by booking type. Required for Business Central, where only BILL, INVOICE, BILL_CREDIT_NOTE and INVOICE_CREDIT_NOTE are supported
  */
 export const GetBookingProposalsBookingType = {
   Invoice: "INVOICE",
@@ -41,7 +41,7 @@ export const GetBookingProposalsBookingType = {
   Other: "OTHER",
 } as const;
 /**
- * Filter booking proposals by booking type
+ * Filter booking proposals by booking type. Required for Business Central, where only BILL, INVOICE, BILL_CREDIT_NOTE and INVOICE_CREDIT_NOTE are supported
  */
 export type GetBookingProposalsBookingType = ClosedEnum<
   typeof GetBookingProposalsBookingType
@@ -114,7 +114,7 @@ export type GetBookingProposalsRequest = {
    */
   companyId?: string | undefined;
   /**
-   * Filter booking proposals by booking type
+   * Filter booking proposals by booking type. Required for Business Central, where only BILL, INVOICE, BILL_CREDIT_NOTE and INVOICE_CREDIT_NOTE are supported
    */
   bookingType?: GetBookingProposalsBookingType | undefined;
   /**
@@ -133,6 +133,10 @@ export type GetBookingProposalsRequest = {
    * Sort direction for the ordered results
    */
   orderDir?: GetBookingProposalsOrderDir | undefined;
+  /**
+   * Number of an order; only booking proposals that belong to this order are returned. Only supported for Business Central with the booking types BILL and INVOICE
+   */
+  orderNumber?: string | undefined;
   /**
    * API key
    */
@@ -207,6 +211,7 @@ export type GetBookingProposalsRequest$Outbound = {
   rawData?: boolean | undefined;
   orderField?: string | undefined;
   orderDir?: string | undefined;
+  orderNumber?: string | undefined;
   apiKey?: string | undefined;
   accountKey?: string | undefined;
 };
@@ -227,6 +232,7 @@ export const GetBookingProposalsRequest$outboundSchema: z.ZodMiniType<
     rawData: z.optional(z.boolean()),
     orderField: z.optional(GetBookingProposalsOrderField$outboundSchema),
     orderDir: z.optional(GetBookingProposalsOrderDir$outboundSchema),
+    orderNumber: z.optional(z.string()),
     apiKey: z.optional(z.string()),
     accountKey: z.optional(z.string()),
   })

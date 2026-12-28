@@ -29,11 +29,12 @@ let value: LineItemResponse = {
   discountAmount2: 1511.36,
   discountPercentage: 2254.26,
   discountPercentage2: null,
+  quantity: 2359.18,
   taxCode: "<value>",
-  taxRatePercentage: 1405.29,
-  totalGrossAmount: 7091.84,
-  totalNetAmount: 7987.05,
-  type: "SERVICES",
+  taxRatePercentage: 7091.84,
+  totalGrossAmount: 7987.05,
+  totalNetAmount: 9080.56,
+  type: "GOODS",
   updatedDate: "<value>",
 };
 ```
@@ -57,6 +58,7 @@ let value: LineItemResponse = {
 | `discountAmount2`                                                                      | *number*                                                                               | :heavy_check_mark:                                                                     | N/A                                                                                    |
 | `discountPercentage`                                                                   | *number*                                                                               | :heavy_check_mark:                                                                     | N/A                                                                                    |
 | `discountPercentage2`                                                                  | *number*                                                                               | :heavy_check_mark:                                                                     | N/A                                                                                    |
+| `quantity`                                                                             | *number*                                                                               | :heavy_check_mark:                                                                     | N/A                                                                                    |
 | `taxCode`                                                                              | *string*                                                                               | :heavy_check_mark:                                                                     | N/A                                                                                    |
 | `taxRatePercentage`                                                                    | *number*                                                                               | :heavy_check_mark:                                                                     | N/A                                                                                    |
 | `totalGrossAmount`                                                                     | *number*                                                                               | :heavy_check_mark:                                                                     | N/A                                                                                    |

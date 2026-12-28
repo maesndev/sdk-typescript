@@ -14,7 +14,7 @@ let value: GetWebhooksResponse = {
       createdDate: "<value>",
       expiresDate: "<value>",
       updatedDate: "<value>",
-      callbackUrl: "https://crushing-equal.info/",
+      callbackUrl: "https://rosy-instruction.name/",
     },
   ],
   errors: {},

@@ -1,11 +1,11 @@
-# RawData
+# BaseResponseDtoErrors
 
 ## Example Usage
 
 ```typescript
-import { RawData } from "@maesn/typescript-sdk/models";
+import { BaseResponseDtoErrors } from "@maesn/typescript-sdk/models";
 
-let value: RawData = {};
+let value: BaseResponseDtoErrors = {};
 ```
 
 ## Fields

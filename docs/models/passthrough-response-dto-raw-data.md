@@ -1,11 +1,11 @@
-# CreatePassThroughRequestData
+# PassthroughResponseDtoRawData
 
 ## Example Usage
 
 ```typescript
-import { CreatePassThroughRequestData } from "@maesn/typescript-sdk/models/operations";
+import { PassthroughResponseDtoRawData } from "@maesn/typescript-sdk/models";
 
-let value: CreatePassThroughRequestData = {};
+let value: PassthroughResponseDtoRawData = {};
 ```
 
 ## Fields

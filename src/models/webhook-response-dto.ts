@@ -10,10 +10,10 @@ import { SDKValidationError } from "./errors/sdk-validation-error.js";
 
 export type WebhookResponseDto = {
   id: string;
-  createdDate: string;
-  expiresDate: string;
-  updatedDate: string;
-  callbackUrl: string;
+  createdDate: string | null;
+  expiresDate: string | null;
+  updatedDate: string | null;
+  callbackUrl: string | null;
   secret?: string | undefined;
 };
 
@@ -24,10 +24,10 @@ export const WebhookResponseDto$inboundSchema: z.ZodMiniType<
 > = /* @__PURE__ */ lazySchema$(() =>
   z.object({
     id: types.string(),
-    createdDate: types.string(),
-    expiresDate: types.string(),
-    updatedDate: types.string(),
-    callbackUrl: types.string(),
+    createdDate: types.nullable(types.string()),
+    expiresDate: types.nullable(types.string()),
+    updatedDate: types.nullable(types.string()),
+    callbackUrl: types.nullable(types.string()),
     secret: types.optional(types.string()),
   })
 );

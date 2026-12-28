@@ -13,18 +13,20 @@ let value: PurchaseOrderLineItemResponseDto = {
     "indeed furiously dependency gee sweetly slope above fooey reproach provided",
   itemName: "<value>",
   quantity: 4757.02,
+  quantityInvoiced: 8444.62,
+  quantityReceived: 244.03,
   taxCode: "<value>",
-  taxRatePercentage: 3719.9,
-  totalDiscountAmount: null,
-  totalDiscountPercentage: 4846.09,
-  totalGrossAmount: 1582.11,
-  totalNetAmount: 7532,
-  totalTaxAmount: 5868.3,
-  unitAmount: 349.19,
-  unitDiscountAmount: 6363.64,
-  unitDiscountPercentage: 7016.11,
+  taxRatePercentage: 6903.07,
+  totalDiscountAmount: 4459.82,
+  totalDiscountPercentage: 8127.38,
+  totalGrossAmount: 8247.86,
+  totalNetAmount: null,
+  totalTaxAmount: 6363.64,
+  unitAmount: 7016.11,
+  unitDiscountAmount: 3675.73,
+  unitDiscountPercentage: 7125.65,
   unitName: "<value>",
-  updatedDate: "<value>",
+  updatedDate: null,
 };
 ```
 
@@ -38,6 +40,8 @@ let value: PurchaseOrderLineItemResponseDto = {
 | `description`             | *string*                  | :heavy_check_mark:        | N/A                       |
 | `itemName`                | *string*                  | :heavy_check_mark:        | N/A                       |
 | `quantity`                | *number*                  | :heavy_check_mark:        | N/A                       |
+| `quantityInvoiced`        | *number*                  | :heavy_check_mark:        | N/A                       |
+| `quantityReceived`        | *number*                  | :heavy_check_mark:        | N/A                       |
 | `taxCode`                 | *string*                  | :heavy_check_mark:        | N/A                       |
 | `taxRatePercentage`       | *number*                  | :heavy_check_mark:        | N/A                       |
 | `totalDiscountAmount`     | *number*                  | :heavy_check_mark:        | N/A                       |

@@ -4,6 +4,7 @@
 
 import * as z from "zod/v4-mini";
 import { lazySchema as lazySchema$, safeParse } from "../../lib/schemas.js";
+import { ClosedEnum } from "../../types/enums.js";
 import { Result as SafeParseResult } from "../../types/fp.js";
 import * as types from "../../types/primitives.js";
 import { SDKValidationError } from "../errors/sdk-validation-error.js";
@@ -14,8 +15,33 @@ export type GetBookingProposalGlobals = {
   accountKey?: string | undefined;
 };
 
+/**
+ * Type of the booking proposal. Required for Business Central, where only BILL, INVOICE, BILL_CREDIT_NOTE and INVOICE_CREDIT_NOTE are supported
+ */
+export const GetBookingProposalBookingType = {
+  Invoice: "INVOICE",
+  Bill: "BILL",
+  CreditNote: "CREDIT_NOTE",
+  CreditCard: "CREDIT_CARD",
+  Expense: "EXPENSE",
+  InvoiceCreditNote: "INVOICE_CREDIT_NOTE",
+  BillCreditNote: "BILL_CREDIT_NOTE",
+  DownPayment: "DOWN_PAYMENT",
+  Other: "OTHER",
+} as const;
+/**
+ * Type of the booking proposal. Required for Business Central, where only BILL, INVOICE, BILL_CREDIT_NOTE and INVOICE_CREDIT_NOTE are supported
+ */
+export type GetBookingProposalBookingType = ClosedEnum<
+  typeof GetBookingProposalBookingType
+>;
+
 export type GetBookingProposalRequest = {
   bookingProposalId: string;
+  /**
+   * Type of the booking proposal. Required for Business Central, where only BILL, INVOICE, BILL_CREDIT_NOTE and INVOICE_CREDIT_NOTE are supported
+   */
+  bookingType?: GetBookingProposalBookingType | undefined;
   /**
    * Environment name (required for multi-environment systems such as Business Central)
    */
@@ -66,8 +92,14 @@ export type GetBookingProposalResponse = {
 };
 
 /** @internal */
+export const GetBookingProposalBookingType$outboundSchema: z.ZodMiniEnum<
+  typeof GetBookingProposalBookingType
+> = /* @__PURE__ */ lazySchema$(() => z.enum(GetBookingProposalBookingType));
+
+/** @internal */
 export type GetBookingProposalRequest$Outbound = {
   bookingProposalId: string;
+  bookingType?: string | undefined;
   environmentName?: string | undefined;
   companyId?: string | undefined;
   rawData?: boolean | undefined;
@@ -82,6 +114,7 @@ export const GetBookingProposalRequest$outboundSchema: z.ZodMiniType<
 > = /* @__PURE__ */ lazySchema$(() =>
   z.object({
     bookingProposalId: z.string(),
+    bookingType: z.optional(GetBookingProposalBookingType$outboundSchema),
     environmentName: z.optional(z.string()),
     companyId: z.optional(z.string()),
     rawData: z.optional(z.boolean()),
